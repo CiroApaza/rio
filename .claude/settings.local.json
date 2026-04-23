@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/User/Documents/hosting_rio/admin_tienda/js//**)",
+      "Read(//c/Users/User/Documents/hosting_rio/admin_tienda/css//**)"
+    ]
+  }
+}

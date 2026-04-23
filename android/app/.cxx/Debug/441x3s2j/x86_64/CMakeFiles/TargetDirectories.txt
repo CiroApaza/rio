@@ -1,0 +1,2 @@
+C:/Users/User/Documents/rio/android/app/.cxx/Debug/441x3s2j/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/User/Documents/rio/android/app/.cxx/Debug/441x3s2j/x86_64/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,6002 @@
+[
+  {
+    "numero": "1",
+    "tema": "Trabajo",
+    "refran": "Al que madruga, Dios lo ayuda",
+    "significado": "Quien se esfuerza desde temprano tiene más oportunidades de éxito"
+  },
+  {
+    "numero": "2",
+    "tema": "Vida",
+    "refran": "El que teme sufrir, ya sufre el temor",
+    "significado": "Vivir con miedo al sufrimiento ya es sufrimiento en sí"
+  },
+  {
+    "numero": "3",
+    "tema": "Salud",
+    "refran": "Más vale prevenir que curar",
+    "significado": "Es mejor cuidar la salud antes que enfermarse"
+  },
+  {
+    "numero": "4",
+    "tema": "Esfuerzo",
+    "refran": "El que quiere celeste, que le cueste",
+    "significado": "Lograr cosas valiosas requiere esfuerzo"
+  },
+  {
+    "numero": "5",
+    "tema": "Perseverancia",
+    "refran": "Quien persevera, alcanza",
+    "significado": "La constancia lleva al éxito"
+  },
+  {
+    "numero": "6",
+    "tema": "Planificación",
+    "refran": "No dejes para mañana lo que puedes hacer hoy",
+    "significado": "Actuar con prontitud evita problemas futuros"
+  },
+  {
+    "numero": "7",
+    "tema": "Amor",
+    "refran": "Donde hay amor, hay vida",
+    "significado": "El amor da sentido a la existencia"
+  },
+  {
+    "numero": "8",
+    "tema": "Amistad",
+    "refran": "Un amigo en la necesidad es un amigo de verdad",
+    "significado": "La verdadera amistad se demuestra en la adversidad"
+  },
+  {
+    "numero": "9",
+    "tema": "Familia",
+    "refran": "La sangre tira más que el agua",
+    "significado": "Los lazos familiares suelen ser más fuertes que otros vínculos"
+  },
+  {
+    "numero": "10",
+    "tema": "Dinero",
+    "refran": "No gastes más de lo que ganas",
+    "significado": "Es importante vivir según las posibilidades económicas"
+  },
+  {
+    "numero": "11",
+    "tema": "Tiempo",
+    "refran": "El tiempo es oro",
+    "significado": "El tiempo es valioso y no debe desperdiciarse"
+  },
+  {
+    "numero": "12",
+    "tema": "Naturaleza",
+    "refran": "Después de la tormenta viene la calma",
+    "significado": "Los tiempos difíciles siempre pasan"
+  },
+  {
+    "numero": "13",
+    "tema": "Conocimiento",
+    "refran": "Saber es poder",
+    "significado": "El conocimiento otorga ventaja y libertad"
+  },
+  {
+    "numero": "14",
+    "tema": "Moral",
+    "refran": "Haz el bien sin mirar a quién",
+    "significado": "Se debe hacer lo correcto sin esperar recompensas"
+  },
+  {
+    "numero": "15",
+    "tema": "Suerte",
+    "refran": "El que no arriesga, no gana",
+    "significado": "A veces hay que tomar riesgos para avanzar"
+  },
+  {
+    "numero": "16",
+    "tema": "Experiencia",
+    "refran": "Más sabe el diablo por viejo que por diablo",
+    "significado": "La experiencia trae sabiduría"
+  },
+  {
+    "numero": "17",
+    "tema": "Economía",
+    "refran": "Pan para hoy, hambre para mañana",
+    "significado": "Lo que soluciona hoy puede perjudicar mañana"
+  },
+  {
+    "numero": "18",
+    "tema": "Clima",
+    "refran": "Siembra en abril, y tendrás buen maíz",
+    "significado": "El clima afecta directamente la cosecha"
+  },
+  {
+    "numero": "19",
+    "tema": "Sabiduría",
+    "refran": "El sabio no dice lo que sabe, el necio no sabe lo que dice",
+    "significado": "Diferencia entre sabiduría y necedad"
+  },
+  {
+    "numero": "20",
+    "tema": "Destino",
+    "refran": "Lo que ha de ser, será",
+    "significado": "El destino es inevitable"
+  },
+  {
+    "numero": "21",
+    "tema": "Ética",
+    "refran": "La honestidad es la mejor política",
+    "significado": "Ser honesto trae paz y respeto"
+  },
+  {
+    "numero": "22",
+    "tema": "Soldador",
+    "refran": "Buena soldadura, unión segura",
+    "significado": "Una soldadura bien hecha garantiza firmeza"
+  },
+  {
+    "numero": "23",
+    "tema": "Maestro",
+    "refran": "El maestro deja huella eterna",
+    "significado": "Un buen maestro impacta la vida para siempre"
+  },
+  {
+    "numero": "24",
+    "tema": "Trabajo",
+    "refran": "Sin trabajo no hay recompensa",
+    "significado": "El esfuerzo laboral es la base del éxito"
+  },
+  {
+    "numero": "25",
+    "tema": "Vida",
+    "refran": "Vive y deja vivir",
+    "significado": "Respetar la vida ajena es fundamental"
+  },
+  {
+    "numero": "26",
+    "tema": "Salud",
+    "refran": "La risa es el mejor remedio",
+    "significado": "La risa alivia el alma y es buena para la salud"
+  },
+  {
+    "numero": "27",
+    "tema": "Planificación",
+    "refran": "El que mucho abarca, poco aprieta",
+    "significado": "Es mejor hacer pocas cosas bien que muchas mal"
+  },
+  {
+    "numero": "28",
+    "tema": "Familia",
+    "refran": "Hace falta todo un pueblo para criar a un niño",
+    "significado": "La familia y comunidad son esenciales en la crianza"
+  },
+  {
+    "numero": "29",
+    "tema": "Economía",
+    "refran": "El que guarda siempre tiene",
+    "significado": "Ahorrar es clave para la estabilidad económica"
+  },
+  {
+    "numero": "30",
+    "tema": "Tiempo",
+    "refran": "Más vale tarde que nunca",
+    "significado": "Es mejor hacer algo tarde que nunca hacerlo"
+  },
+  {
+    "numero": "31",
+    "tema": "Vida",
+    "refran": "El que no arriesga no cruza el río",
+    "significado": "Hay que tomar riesgos para avanzar en la vida"
+  },
+  {
+    "numero": "32",
+    "tema": "Trabajo",
+    "refran": "El ocio es la madre de todos los vicios",
+    "significado": "La falta de trabajo genera malos hábitos"
+  },
+  {
+    "numero": "33",
+    "tema": "Soldador",
+    "refran": "Una chispa bien dirigida hace una gran unión",
+    "significado": "Precisión y técnica son claves en la soldadura"
+  },
+  {
+    "numero": "34",
+    "tema": "Maestro",
+    "refran": "Aprender del maestro es sembrar futuro",
+    "significado": "La enseñanza impacta a largo plazo"
+  },
+  {
+    "numero": "35",
+    "tema": "Sabiduría",
+    "refran": "Quien pregunta, aprende",
+    "significado": "No hay vergüenza en buscar saber más"
+  },
+  {
+    "numero": "36",
+    "tema": "Destino",
+    "refran": "Cada quien es arquitecto de su propio destino",
+    "significado": "Nuestras decisiones moldean el futuro"
+  },
+  {
+    "numero": "37",
+    "tema": "Ética",
+    "refran": "Obra bien y no mires a quién",
+    "significado": "El bien debe hacerse sin esperar recompensa"
+  },
+  {
+    "numero": "38",
+    "tema": "Amistad",
+    "refran": "Más vale un amigo que cien conocidos",
+    "significado": "La calidad importa más que la cantidad"
+  },
+  {
+    "numero": "39",
+    "tema": "Suerte",
+    "refran": "A quien madruga, la suerte le ayuda",
+    "significado": "Levantarse temprano aumenta las oportunidades"
+  },
+  {
+    "numero": "40",
+    "tema": "Clima",
+    "refran": "Tras la lluvia sale el sol",
+    "significado": "Después de tiempos difíciles vienen mejores"
+  },
+  {
+    "numero": "41",
+    "tema": "Salud",
+    "refran": "El que tiene salud, lo tiene todo",
+    "significado": "La salud es el mayor tesoro que puede tener una persona"
+  },
+  {
+    "numero": "42",
+    "tema": "Esfuerzo",
+    "refran": "A grandes sueños, grandes esfuerzos",
+    "significado": "Los grandes proyectos requieren gran dedicación"
+  },
+  {
+    "numero": "43",
+    "tema": "Perseverancia",
+    "refran": "Gotas a gotas, la piedra se rompe",
+    "significado": "La constancia vence cualquier obstáculo"
+  },
+  {
+    "numero": "44",
+    "tema": "Planificación",
+    "refran": "El que no planifica, planea fracasar",
+    "significado": "Sin una estrategia clara, el fracaso es casi seguro"
+  },
+  {
+    "numero": "45",
+    "tema": "Amor",
+    "refran": "La amistad es amor sin los ojos cubiertos",
+    "significado": "La amistad verdadera se basa en el afecto sincero"
+  },
+  {
+    "numero": "46",
+    "tema": "Familia",
+    "refran": "Donde hay familia, hay hogar",
+    "significado": "La familia brinda compañía y sentido de pertenencia"
+  },
+  {
+    "numero": "47",
+    "tema": "Tiempo",
+    "refran": "Dinero fama o dicha, pero el tiempo se va",
+    "significado": "El tiempo es un recurso irreemplazable"
+  },
+  {
+    "numero": "48",
+    "tema": "Clima",
+    "refran": "No hay lugar pequeño donde el trueno no suene",
+    "significado": "Las circunstancias pequeñas también traen impacto"
+  },
+  {
+    "numero": "49",
+    "tema": "Maestro",
+    "refran": "El maestro no abre puertas, te da las llaves",
+    "significado": "El buen maestro entrega herramientas para la vida"
+  },
+  {
+    "numero": "50",
+    "tema": "Sabiduría",
+    "refran": "Sabio no es quien lo sabe todo, sino quien lo aprende todo",
+    "significado": "El sabio es aquel que siempre está aprendiendo"
+  },
+  {
+    "numero": "51",
+    "tema": "Ética",
+    "refran": "Quien roba una vez, lo hará dos veces",
+    "significado": "La falta de ética suele repetirse si no se corrige"
+  },
+  {
+    "numero": "52",
+    "tema": "Destino",
+    "refran": "El destino guía a quien lo sigue y arrastra a quien se le resiste",
+    "significado": "Aceptando el destino es más fácil avanzar"
+  },
+  {
+    "numero": "53",
+    "tema": "Sabiduría",
+    "refran": "El sabio cambia de opinión, el necio nunca",
+    "significado": "Reconocer errores es signo de inteligencia"
+  },
+  {
+    "numero": "54",
+    "tema": "Soldador",
+    "refran": "Donde hay buen pulso, hay buena unión",
+    "significado": "La destreza del soldador garantiza calidad"
+  },
+  {
+    "numero": "55",
+    "tema": "Maestro",
+    "refran": "El mejor maestro es el que hace que el alumno lo supere",
+    "significado": "La buena enseñanza busca el crecimiento del otro"
+  },
+  {
+    "numero": "56",
+    "tema": "Trabajo",
+    "refran": "La pereza es el mayor enemigo del trabajador",
+    "significado": "El ocio impide lograr metas"
+  },
+  {
+    "numero": "57",
+    "tema": "Vida",
+    "refran": "El que no vive para servir, no sirve para vivir",
+    "significado": "La vida cobra sentido cuando ayudamos a otros"
+  },
+  {
+    "numero": "58",
+    "tema": "Conocimiento",
+    "refran": "Cuanto más aprendo, más me doy cuenta de lo que ignoro",
+    "significado": "El conocimiento revela la propia ignorancia"
+  },
+  {
+    "numero": "59",
+    "tema": "Tiempo",
+    "refran": "El tiempo perdido, los santos lo lloran",
+    "significado": "Perder el tiempo es motivo de verdadero pesar"
+  },
+  {
+    "numero": "60",
+    "tema": "Amistad",
+    "refran": "El amigo fiel vale más que el oro",
+    "significado": "La verdadera amistad no tiene precio"
+  },
+  {
+    "numero": "61",
+    "tema": "Familia",
+    "refran": "La familia es el ancla del alma",
+    "significado": "La familia da estabilidad y fortaleza emocional"
+  },
+  {
+    "numero": "62",
+    "tema": "Dinero",
+    "refran": "Dinero que llega fácil, fácil se va",
+    "significado": "El dinero mal ganado no perdura"
+  },
+  {
+    "numero": "63",
+    "tema": "Esfuerzo",
+    "refran": "El bambú aguanta años antes de crecer, pero cuando lo hace, es imparable",
+    "significado": "Los esfuerzos invisibles dan frutos sólidos"
+  },
+  {
+    "numero": "64",
+    "tema": "Planificación",
+    "refran": "Antes de cortar el árbol, afila el hacha",
+    "significado": "Prepararse bien evita errores"
+  },
+  {
+    "numero": "65",
+    "tema": "Suerte",
+    "refran": "La suerte favorece a los valientes",
+    "significado": "El coraje atrae oportunidades"
+  },
+  {
+    "numero": "66",
+    "tema": "Experiencia",
+    "refran": "Las cicatrices son medallas del alma",
+    "significado": "Cada herida deja un aprendizaje"
+  },
+  {
+    "numero": "67",
+    "tema": "Clima",
+    "refran": "Cuando sopla el viento del cambio, algunos construyen muros y otros molinos",
+    "significado": "Aprovechar las crisis trae beneficio"
+  },
+  {
+    "numero": "68",
+    "tema": "Ética",
+    "refran": "El que hace trampa cava su propia fosa",
+    "significado": "La falta de ética trae consecuencias"
+  },
+  {
+    "numero": "69",
+    "tema": "Destino",
+    "refran": "Ningún viento es favorable para quien no sabe a dónde va",
+    "significado": "El destino requiere dirección clara"
+  },
+  {
+    "numero": "70",
+    "tema": "Sabiduría",
+    "refran": "Los sabios escuchan más de lo que hablan",
+    "significado": "La escucha es clave para aprender"
+  },
+  {
+    "numero": "71",
+    "tema": "Soldador",
+    "refran": "Soldadura limpia, trabajo digno",
+    "significado": "Un buen acabado refleja profesionalismo"
+  },
+  {
+    "numero": "72",
+    "tema": "Maestro",
+    "refran": "Un buen maestro enseña con el ejemplo",
+    "significado": "La conducta educa más que las palabras"
+  },
+  {
+    "numero": "73",
+    "tema": "Trabajo",
+    "refran": "Sin sudor no hay progreso",
+    "significado": "El esfuerzo físico es base de todo logro"
+  },
+  {
+    "numero": "74",
+    "tema": "Vida",
+    "refran": "No es más rico el que más tiene, sino el que menos necesita",
+    "significado": "La vida plena no depende de lo material"
+  },
+  {
+    "numero": "75",
+    "tema": "Conocimiento",
+    "refran": "El conocimiento pesa, pero nunca estorba",
+    "significado": "Saber siempre es útil"
+  },
+  {
+    "numero": "76",
+    "tema": "Tiempo",
+    "refran": "Cada segundo es una moneda que no regresa",
+    "significado": "Valora el tiempo porque no se recupera"
+  },
+  {
+    "numero": "77",
+    "tema": "Amistad",
+    "refran": "Amigo viejo, abrigo nuevo",
+    "significado": "Un amigo antiguo siempre abriga el alma"
+  },
+  {
+    "numero": "78",
+    "tema": "Familia",
+    "refran": "En el hogar empieza la patria",
+    "significado": "La familia es la base de la sociedad"
+  },
+  {
+    "numero": "79",
+    "tema": "Dinero",
+    "refran": "Con el dinero se compra la cama, pero no el sueño",
+    "significado": "Hay cosas que el dinero no puede dar"
+  },
+  {
+    "numero": "80",
+    "tema": "Esfuerzo",
+    "refran": "Sin espinas no hay rosas",
+    "significado": "Toda recompensa requiere esfuerzo"
+  },
+  {
+    "numero": "81",
+    "tema": "Planificación",
+    "refran": "El que no planea, naufraga",
+    "significado": "Sin planificación se pierde el rumbo"
+  },
+  {
+    "numero": "82",
+    "tema": "Suerte",
+    "refran": "La suerte visita a quienes trabajan duro",
+    "significado": "El trabajo atrae fortuna"
+  },
+  {
+    "numero": "83",
+    "tema": "Experiencia",
+    "refran": "El que tropieza aprende el terreno",
+    "significado": "Los errores enseñan a avanzar"
+  },
+  {
+    "numero": "84",
+    "tema": "Clima",
+    "refran": "Cada nube tiene un lado brillante",
+    "significado": "Incluso lo malo puede traer algo bueno"
+  },
+  {
+    "numero": "85",
+    "tema": "Ética",
+    "refran": "Lo correcto no siempre es fácil",
+    "significado": "Actuar éticamente requiere valentía"
+  },
+  {
+    "numero": "86",
+    "tema": "Destino",
+    "refran": "No puedes cambiar el viento, pero sí ajustar tus velas",
+    "significado": "Adáptate al destino sin rendirte"
+  },
+  {
+    "numero": "87",
+    "tema": "Sabiduría",
+    "refran": "El tonto enseña lo que sabe, el sabio aprende de todos",
+    "significado": "La humildad es base de la sabiduría"
+  },
+  {
+    "numero": "88",
+    "tema": "Soldador",
+    "refran": "La unión bien hecha no se nota, pero resiste",
+    "significado": "El buen trabajo se reconoce por su durabilidad"
+  },
+  {
+    "numero": "89",
+    "tema": "Maestro",
+    "refran": "El alumno brillante honra al maestro justo",
+    "significado": "Un maestro exitoso se mide por sus discípulos"
+  },
+  {
+    "numero": "90",
+    "tema": "Trabajo",
+    "refran": "No hay trabajo pequeño si se hace con dignidad",
+    "significado": "Toda labor merece respeto"
+  },
+  {
+    "numero": "91",
+    "tema": "Vida",
+    "refran": "Vivir es aprender a perder y seguir caminando",
+    "significado": "La vida incluye caídas y crecimiento"
+  },
+  {
+    "numero": "92",
+    "tema": "Conocimiento",
+    "refran": "Un libro abierto es un amigo que habla",
+    "significado": "La lectura transmite sabiduría"
+  },
+  {
+    "numero": "93",
+    "tema": "Tiempo",
+    "refran": "La paciencia es el arte de esperar con alegría",
+    "significado": "Esperar con calma es una virtud"
+  },
+  {
+    "numero": "94",
+    "tema": "Amistad",
+    "refran": "La amistad verdadera es un árbol de raíces profundas",
+    "significado": "La amistad sólida perdura con los años"
+  },
+  {
+    "numero": "95",
+    "tema": "Familia",
+    "refran": "Los hijos son el puente al futuro",
+    "significado": "La familia continúa en las nuevas generaciones"
+  },
+  {
+    "numero": "96",
+    "tema": "Dinero",
+    "refran": "El dinero puede comprar el reloj, pero no el tiempo",
+    "significado": "Algunas cosas no se compran"
+  },
+  {
+    "numero": "97",
+    "tema": "Esfuerzo",
+    "refran": "Quien no siembra, no cosecha",
+    "significado": "El esfuerzo es condición del éxito"
+  },
+  {
+    "numero": "98",
+    "tema": "Planificación",
+    "refran": "Un mapa no evita el viaje, pero lo orienta",
+    "significado": "Planear no quita el trabajo, pero ayuda"
+  },
+  {
+    "numero": "99",
+    "tema": "Suerte",
+    "refran": "A la suerte hay que ayudarla con trabajo",
+    "significado": "La acción provoca fortuna"
+  },
+  {
+    "numero": "100",
+    "tema": "Experiencia",
+    "refran": "Una herida bien curada es lección aprendida",
+    "significado": "El sufrimiento trae sabiduría"
+  },
+  {
+    "numero": "101",
+    "tema": "Trabajo",
+    "refran": "No hay atajo sin trabajo",
+    "significado": "Todo logro necesita esfuerzo real"
+  },
+  {
+    "numero": "102",
+    "tema": "Vida",
+    "refran": "La vida es una rueda que no deja de girar",
+    "significado": "Todo cambia, nada es permanente"
+  },
+  {
+    "numero": "103",
+    "tema": "Salud",
+    "refran": "Quien come bien, vive bien",
+    "significado": "La salud empieza por una buena alimentación"
+  },
+  {
+    "numero": "104",
+    "tema": "Esfuerzo",
+    "refran": "El río rompe la piedra por persistencia, no por fuerza",
+    "significado": "La constancia supera la fuerza"
+  },
+  {
+    "numero": "105",
+    "tema": "Perseverancia",
+    "refran": "Cada día que amanece es una nueva oportunidad",
+    "significado": "La perseverancia renace cada mañana"
+  },
+  {
+    "numero": "106",
+    "tema": "Planificación",
+    "refran": "Quien no sabe a dónde va, ya llegó",
+    "significado": "La falta de plan es un destino incierto"
+  },
+  {
+    "numero": "107",
+    "tema": "Amor",
+    "refran": "El amor crece en silencio y se cultiva con actos",
+    "significado": "El amor se demuestra con acciones"
+  },
+  {
+    "numero": "108",
+    "tema": "Amistad",
+    "refran": "El amigo que escucha, es un tesoro que consuela",
+    "significado": "La escucha es el alma de la amistad"
+  },
+  {
+    "numero": "109",
+    "tema": "Familia",
+    "refran": "El árbol genealógico se cuida desde las raíces",
+    "significado": "Una familia fuerte viene de buenos valores"
+  },
+  {
+    "numero": "110",
+    "tema": "Dinero",
+    "refran": "El dinero sin sabiduría es como agua en las manos",
+    "significado": "Sin gestión, el dinero se escapa"
+  },
+  {
+    "numero": "111",
+    "tema": "Tiempo",
+    "refran": "Cada cosa tiene su momento bajo el sol",
+    "significado": "Todo llega en su debido tiempo"
+  },
+  {
+    "numero": "112",
+    "tema": "Naturaleza",
+    "refran": "El que cuida el agua, cuida la vida",
+    "significado": "La naturaleza es vital para sobrevivir"
+  },
+  {
+    "numero": "113",
+    "tema": "Conocimiento",
+    "refran": "Conocer otros pueblos es conocerse a sí mismo",
+    "significado": "Aprender de otros amplía tu visión"
+  },
+  {
+    "numero": "114",
+    "tema": "Moral",
+    "refran": "Lo justo no siempre es lo más fácil",
+    "significado": "La ética requiere valentía y decisión"
+  },
+  {
+    "numero": "115",
+    "tema": "Suerte",
+    "refran": "La suerte no visita a quien no abre la puerta",
+    "significado": "Se necesita estar preparado para aprovecharla"
+  },
+  {
+    "numero": "116",
+    "tema": "Experiencia",
+    "refran": "Solo el que camina, tropieza",
+    "significado": "La experiencia se gana andando"
+  },
+  {
+    "numero": "117",
+    "tema": "Economía",
+    "refran": "Haz rendir la moneda y no llores su escasez",
+    "significado": "Administrar bien es mejor que quejarse"
+  },
+  {
+    "numero": "118",
+    "tema": "Clima",
+    "refran": "Cuando la montaña está quieta, el trueno acecha",
+    "significado": "El clima enseña a estar atentos a los cambios"
+  },
+  {
+    "numero": "119",
+    "tema": "Sabiduría",
+    "refran": "El sabio no presume de su saber",
+    "significado": "La sabiduría es humilde"
+  },
+  {
+    "numero": "120",
+    "tema": "Destino",
+    "refran": "No hay camino sin huella",
+    "significado": "Cada acción deja marca en tu destino"
+  },
+  {
+    "numero": "121",
+    "tema": "Ética",
+    "refran": "Lo correcto es hacer lo correcto, aunque nadie mire",
+    "significado": "La ética no depende de ser observado"
+  },
+  {
+    "numero": "122",
+    "tema": "Soldador",
+    "refran": "Una costura bien hecha aguanta el tiempo",
+    "significado": "El trabajo de calidad dura años"
+  },
+  {
+    "numero": "123",
+    "tema": "Maestro",
+    "refran": "Un maestro enseña más con su actitud que con sus palabras",
+    "significado": "El ejemplo es la mejor enseñanza"
+  },
+  {
+    "numero": "124",
+    "tema": "Trabajo",
+    "refran": "Trabajo sin pausa es paso firme",
+    "significado": "El avance constante es la clave"
+  },
+  {
+    "numero": "125",
+    "tema": "Vida",
+    "refran": "La vida no se trata de esperar, sino de crear",
+    "significado": "Toma acción en vez de esperar"
+  },
+  {
+    "numero": "126",
+    "tema": "Salud",
+    "refran": "Cuerpo en movimiento, mente en equilibrio",
+    "significado": "El ejercicio mantiene la salud física y mental"
+  },
+  {
+    "numero": "127",
+    "tema": "Esfuerzo",
+    "refran": "La meta se alcanza paso a paso",
+    "significado": "Avanza aunque sea lentamente"
+  },
+  {
+    "numero": "128",
+    "tema": "Perseverancia",
+    "refran": "La gota constante hace el surco en la roca",
+    "significado": "La persistencia vence obstáculos"
+  },
+  {
+    "numero": "129",
+    "tema": "Planificación",
+    "refran": "Medir dos veces, cortar una",
+    "significado": "Planear evita errores"
+  },
+  {
+    "numero": "130",
+    "tema": "Amor",
+    "refran": "El amor no se grita, se demuestra",
+    "significado": "Las acciones hablan más que las palabras"
+  },
+  {
+    "numero": "131",
+    "tema": "Amistad",
+    "refran": "La amistad sincera no necesita adornos",
+    "significado": "La verdadera amistad es simple y honesta"
+  },
+  {
+    "numero": "132",
+    "tema": "Familia",
+    "refran": "Un hogar sin unión, es solo un techo",
+    "significado": "La familia es más que convivir"
+  },
+  {
+    "numero": "133",
+    "tema": "Dinero",
+    "refran": "El dinero sin paz es como miel con veneno",
+    "significado": "No sirve tener riqueza sin tranquilidad"
+  },
+  {
+    "numero": "134",
+    "tema": "Tiempo",
+    "refran": "El tiempo no se detiene, tampoco tus decisiones",
+    "significado": "Actúa antes de que sea tarde"
+  },
+  {
+    "numero": "135",
+    "tema": "Naturaleza",
+    "refran": "El bosque guarda secretos que curan",
+    "significado": "La naturaleza provee sanación y sabiduría"
+  },
+  {
+    "numero": "136",
+    "tema": "Conocimiento",
+    "refran": "Aprende y enseña, y tu saber no tendrá fin",
+    "significado": "El conocimiento crece al compartirlo"
+  },
+  {
+    "numero": "137",
+    "tema": "Moral",
+    "refran": "Las palabras convencen, el ejemplo arrastra",
+    "significado": "La moral se enseña con acciones"
+  },
+  {
+    "numero": "138",
+    "tema": "Suerte",
+    "refran": "El que lanza la red, algo pesca",
+    "significado": "Intenta, y algo bueno obtendrás"
+  },
+  {
+    "numero": "139",
+    "tema": "Experiencia",
+    "refran": "Quien ha cruzado el fuego no teme la brasa",
+    "significado": "La experiencia da confianza"
+  },
+  {
+    "numero": "140",
+    "tema": "Economía",
+    "refran": "El que administra bien, nunca pasa hambre",
+    "significado": "La buena economía da seguridad"
+  },
+  {
+    "numero": "141",
+    "tema": "Clima",
+    "refran": "La nube que asusta no siempre moja",
+    "significado": "No todo lo que parece malo lo es"
+  },
+  {
+    "numero": "142",
+    "tema": "Sabiduría",
+    "refran": "Leer mucho no hace sabio, pensar sí",
+    "significado": "La sabiduría está en la reflexión"
+  },
+  {
+    "numero": "143",
+    "tema": "Destino",
+    "refran": "La vida no siempre sigue el mapa",
+    "significado": "Acepta los cambios del camino"
+  },
+  {
+    "numero": "144",
+    "tema": "Ética",
+    "refran": "Lo legal no siempre es lo correcto",
+    "significado": "La ética puede ir más allá de la ley"
+  },
+  {
+    "numero": "145",
+    "tema": "Soldador",
+    "refran": "El soldador crea puentes invisibles pero firmes",
+    "significado": "Su trabajo une estructuras de manera sólida"
+  },
+  {
+    "numero": "146",
+    "tema": "Maestro",
+    "refran": "La palabra del maestro florece en el silencio del alumno",
+    "significado": "Escuchar es clave para aprender"
+  },
+  {
+    "numero": "147",
+    "tema": "Trabajo",
+    "refran": "El trabajo bien hecho habla por sí solo",
+    "significado": "La calidad se nota sin explicaciones"
+  },
+  {
+    "numero": "148",
+    "tema": "Vida",
+    "refran": "La vida es arte en movimiento",
+    "significado": "Cada día se construye como una obra"
+  },
+  {
+    "numero": "149",
+    "tema": "Salud",
+    "refran": "Dormir bien es medicina sin costo",
+    "significado": "El descanso es vital para el cuerpo"
+  },
+  {
+    "numero": "150",
+    "tema": "Esfuerzo",
+    "refran": "Subir cuesta, pero la vista vale",
+    "significado": "El esfuerzo vale la pena al final"
+  },
+  {
+    "numero": "151",
+    "tema": "Perseverancia",
+    "refran": "La montaña se sube paso a paso",
+    "significado": "Con constancia se logra cualquier meta"
+  },
+  {
+    "numero": "152",
+    "tema": "Planificación",
+    "refran": "Quien no planifica, improvisa su fracaso",
+    "significado": "Sin un plan claro es fácil errar"
+  },
+  {
+    "numero": "153",
+    "tema": "Amor",
+    "refran": "El amor se construye día a día",
+    "significado": "El amor necesita cuidados constantes"
+  },
+  {
+    "numero": "154",
+    "tema": "Amistad",
+    "refran": "Amigo es quien entra cuando todos salen",
+    "significado": "Los verdaderos amigos aparecen en los peores momentos"
+  },
+  {
+    "numero": "155",
+    "tema": "Familia",
+    "refran": "La familia es la escuela de la vida",
+    "significado": "Los valores nacen y se aprenden en el hogar"
+  },
+  {
+    "numero": "156",
+    "tema": "Dinero",
+    "refran": "El dinero sin control es río desbordado",
+    "significado": "Gastar sin medida trae consecuencias"
+  },
+  {
+    "numero": "157",
+    "tema": "Tiempo",
+    "refran": "El tiempo no se detiene, ni por los reyes",
+    "significado": "Nadie puede controlar el paso del tiempo"
+  },
+  {
+    "numero": "158",
+    "tema": "Naturaleza",
+    "refran": "Quien cuida el árbol, recoge sombra",
+    "significado": "Proteger la naturaleza trae beneficios"
+  },
+  {
+    "numero": "159",
+    "tema": "Conocimiento",
+    "refran": "El conocimiento pesa poco y vale mucho",
+    "significado": "Saber es una riqueza liviana pero poderosa"
+  },
+  {
+    "numero": "160",
+    "tema": "Moral",
+    "refran": "Hacer el bien no tiene horario",
+    "significado": "Siempre es buen momento para actuar con bondad"
+  },
+  {
+    "numero": "161",
+    "tema": "Suerte",
+    "refran": "El que no juega, no gana",
+    "significado": "La suerte también necesita participación"
+  },
+  {
+    "numero": "162",
+    "tema": "Experiencia",
+    "refran": "El que ha vivido mucho, sabe más que mil libros",
+    "significado": "La experiencia enseña más que la teoría"
+  },
+  {
+    "numero": "163",
+    "tema": "Economía",
+    "refran": "Cuentas claras, amistades largas",
+    "significado": "La transparencia económica fortalece relaciones"
+  },
+  {
+    "numero": "164",
+    "tema": "Clima",
+    "refran": "El viento cambia, pero el sabio ajusta sus velas",
+    "significado": "Adaptarse es mejor que resistirse"
+  },
+  {
+    "numero": "165",
+    "tema": "Sabiduría",
+    "refran": "El sabio escucha antes de opinar",
+    "significado": "La sabiduría se demuestra en la prudencia"
+  },
+  {
+    "numero": "166",
+    "tema": "Destino",
+    "refran": "No hay destino sin camino",
+    "significado": "Cada destino requiere de pasos para alcanzarlo"
+  },
+  {
+    "numero": "167",
+    "tema": "Ética",
+    "refran": "La conciencia limpia es el mejor descanso",
+    "significado": "La paz viene de actuar correctamente"
+  },
+  {
+    "numero": "168",
+    "tema": "Soldador",
+    "refran": "Una buena unión es invisible pero fuerte",
+    "significado": "Lo bien hecho no se ve, pero se siente"
+  },
+  {
+    "numero": "169",
+    "tema": "Maestro",
+    "refran": "El maestro enseña, el sabio inspira",
+    "significado": "Un buen educador motiva más allá del conocimiento"
+  },
+  {
+    "numero": "170",
+    "tema": "Trabajo",
+    "refran": "El sudor de hoy es el fruto de mañana",
+    "significado": "El trabajo duro trae recompensas futuras"
+  },
+  {
+    "numero": "171",
+    "tema": "Vida",
+    "refran": "Vivir es arriesgarse con esperanza",
+    "significado": "Sin riesgo no hay experiencia"
+  },
+  {
+    "numero": "172",
+    "tema": "Salud",
+    "refran": "El cuerpo es el templo del alma",
+    "significado": "Cuidar el cuerpo es cuidar el espíritu"
+  },
+  {
+    "numero": "173",
+    "tema": "Esfuerzo",
+    "refran": "Nada se logra sin intención ni acción",
+    "significado": "Esfuerzo y propósito van de la mano"
+  },
+  {
+    "numero": "174",
+    "tema": "Perseverancia",
+    "refran": "Insistir es resistir con propósito",
+    "significado": "La perseverancia no es tozudez, es convicción"
+  },
+  {
+    "numero": "175",
+    "tema": "Planificación",
+    "refran": "Planear no es perder tiempo, es ganarlo",
+    "significado": "La organización mejora los resultados"
+  },
+  {
+    "numero": "176",
+    "tema": "Amor",
+    "refran": "Amar es cuidar incluso cuando nadie ve",
+    "significado": "El amor verdadero es constante y silencioso"
+  },
+  {
+    "numero": "177",
+    "tema": "Amistad",
+    "refran": "El amigo se reconoce en la tormenta",
+    "significado": "La amistad verdadera se prueba en la dificultad"
+  },
+  {
+    "numero": "178",
+    "tema": "Familia",
+    "refran": "Sin raíces, el árbol cae",
+    "significado": "La familia es la base del equilibrio"
+  },
+  {
+    "numero": "179",
+    "tema": "Dinero",
+    "refran": "Más vale poco con paz que mucho con pelea",
+    "significado": "La tranquilidad vale más que la riqueza"
+  },
+  {
+    "numero": "180",
+    "tema": "Tiempo",
+    "refran": "Lo que no haces hoy, mañana será carga",
+    "significado": "Aplazar tareas trae consecuencias"
+  },
+  {
+    "numero": "181",
+    "tema": "Naturaleza",
+    "refran": "El que planta árboles, cree en el mañana",
+    "significado": "Cuidar la tierra es apostar por el futuro"
+  },
+  {
+    "numero": "182",
+    "tema": "Conocimiento",
+    "refran": "El conocimiento compartido se multiplica",
+    "significado": "Saber crece cuando se enseña"
+  },
+  {
+    "numero": "183",
+    "tema": "Moral",
+    "refran": "No se mide el valor por el ruido, sino por los actos",
+    "significado": "La moral se demuestra con acciones"
+  },
+  {
+    "numero": "184",
+    "tema": "Suerte",
+    "refran": "La suerte no siempre toca dos veces",
+    "significado": "Aprovecha las oportunidades cuando llegan"
+  },
+  {
+    "numero": "185",
+    "tema": "Experiencia",
+    "refran": "Cada arruga cuenta una historia",
+    "significado": "La edad trae sabiduría"
+  },
+  {
+    "numero": "186",
+    "tema": "Economía",
+    "refran": "Gastar sin pensar es sembrar deudas",
+    "significado": "La mala gestión lleva a problemas"
+  },
+  {
+    "numero": "187",
+    "tema": "Clima",
+    "refran": "La lluvia moja al que no se protege",
+    "significado": "Hay que estar preparados para los cambios"
+  },
+  {
+    "numero": "188",
+    "tema": "Sabiduría",
+    "refran": "El sabio no presume de saber",
+    "significado": "La humildad es parte del conocimiento"
+  },
+  {
+    "numero": "189",
+    "tema": "Destino",
+    "refran": "El destino no espera al indeciso",
+    "significado": "La vida avanza aunque dudes"
+  },
+  {
+    "numero": "190",
+    "tema": "Ética",
+    "refran": "El camino recto puede ser el más difícil, pero es el más seguro",
+    "significado": "La ética garantiza tranquilidad"
+  },
+  {
+    "numero": "191",
+    "tema": "Soldador",
+    "refran": "Una chispa bien guiada fortalece la estructura",
+    "significado": "La precisión es clave en soldadura"
+  },
+  {
+    "numero": "192",
+    "tema": "Maestro",
+    "refran": "Educar es encender una luz que nunca se apaga",
+    "significado": "La enseñanza deja huella eterna"
+  },
+  {
+    "numero": "193",
+    "tema": "Trabajo",
+    "refran": "Trabajar con orgullo es trabajar con arte",
+    "significado": "La pasión transforma el esfuerzo"
+  },
+  {
+    "numero": "194",
+    "tema": "Vida",
+    "refran": "La vida no se mide en años, sino en momentos",
+    "significado": "Lo importante es la calidad, no la duración"
+  },
+  {
+    "numero": "195",
+    "tema": "Salud",
+    "refran": "Más vale paso lento que correr enfermo",
+    "significado": "La salud es más importante que la prisa"
+  },
+  {
+    "numero": "196",
+    "tema": "Esfuerzo",
+    "refran": "Subir cuesta, pero lo alto vale la pena",
+    "significado": "El sacrificio tiene recompensa"
+  },
+  {
+    "numero": "197",
+    "tema": "Perseverancia",
+    "refran": "Caer no es fallar, rendirse sí",
+    "significado": "Lo importante es seguir intentando"
+  },
+  {
+    "numero": "198",
+    "tema": "Planificación",
+    "refran": "Antes de mojarse, mire el cielo",
+    "significado": "Anticiparse evita problemas"
+  },
+  {
+    "numero": "199",
+    "tema": "Amor",
+    "refran": "El amor es cuidado constante, no promesas vacías",
+    "significado": "El amor se sostiene en los hechos"
+  },
+  {
+    "numero": "200",
+    "tema": "Amistad",
+    "refran": "La amistad es un hilo que no se rompe con la distancia",
+    "significado": "Los amigos verdaderos permanecen"
+  },
+  {
+    "numero": "201",
+    "tema": "Familia",
+    "refran": "La familia es el refugio del alma",
+    "significado": "La familia brinda consuelo en toda situación"
+  },
+  {
+    "numero": "202",
+    "tema": "Dinero",
+    "refran": "La riqueza sin generosidad es pobreza del alma",
+    "significado": "El dinero sin bondad no vale"
+  },
+  {
+    "numero": "203",
+    "tema": "Tiempo",
+    "refran": "Quien domina su tiempo, domina su vida",
+    "significado": "Saber organizarse es clave"
+  },
+  {
+    "numero": "204",
+    "tema": "Naturaleza",
+    "refran": "El que respeta la tierra, cosecha gratitud",
+    "significado": "Cuidar el entorno trae beneficios"
+  },
+  {
+    "numero": "205",
+    "tema": "Conocimiento",
+    "refran": "Estudiar no garantiza sabiduría, reflexionar sí",
+    "significado": "La sabiduría requiere profundidad"
+  },
+  {
+    "numero": "206",
+    "tema": "Moral",
+    "refran": "Tu carácter es lo que haces cuando nadie te ve",
+    "significado": "La moral se revela en lo oculto"
+  },
+  {
+    "numero": "207",
+    "tema": "Suerte",
+    "refran": "La suerte llega con paso lento pero firme",
+    "significado": "Paciencia ante lo bueno que llega"
+  },
+  {
+    "numero": "208",
+    "tema": "Experiencia",
+    "refran": "Los errores enseñan más que los éxitos",
+    "significado": "Aprender de fallos es sabio"
+  },
+  {
+    "numero": "209",
+    "tema": "Economía",
+    "refran": "El que cuida el centavo, cuida el futuro",
+    "significado": "Pequeños gastos también importan"
+  },
+  {
+    "numero": "210",
+    "tema": "Clima",
+    "refran": "El trueno anuncia pero no siempre amenaza",
+    "significado": "No todos los cambios climáticos son peligrosos"
+  },
+  {
+    "numero": "211",
+    "tema": "Sabiduría",
+    "refran": "El sabio duda, el ignorante asegura",
+    "significado": "La sabiduría es humilde"
+  },
+  {
+    "numero": "212",
+    "tema": "Destino",
+    "refran": "Tu camino es tu historia escrita en pasos",
+    "significado": "El destino se construye al andar"
+  },
+  {
+    "numero": "213",
+    "tema": "Ética",
+    "refran": "No vendas tu paz por unas monedas",
+    "significado": "La ética vale más que el dinero"
+  },
+  {
+    "numero": "214",
+    "tema": "Soldador",
+    "refran": "Un buen cordón une más que el acero",
+    "significado": "La técnica del soldador asegura durabilidad"
+  },
+  {
+    "numero": "215",
+    "tema": "Maestro",
+    "refran": "El mejor maestro aprende de sus alumnos",
+    "significado": "Educar también es aprender"
+  },
+  {
+    "numero": "216",
+    "tema": "Trabajo",
+    "refran": "Donde hay voluntad, hay obra",
+    "significado": "La motivación impulsa la acción"
+  },
+  {
+    "numero": "217",
+    "tema": "Vida",
+    "refran": "Quien no vive para hoy, no vive",
+    "significado": "Vivir el presente es vital"
+  },
+  {
+    "numero": "218",
+    "tema": "Salud",
+    "refran": "La salud entra por la boca",
+    "significado": "Cuidar lo que comemos es clave"
+  },
+  {
+    "numero": "219",
+    "tema": "Esfuerzo",
+    "refran": "Ningún río llega al mar sin esfuerzo",
+    "significado": "Todo logro exige lucha"
+  },
+  {
+    "numero": "220",
+    "tema": "Perseverancia",
+    "refran": "Un paso más puede ser la diferencia",
+    "significado": "No rendirse es esencial"
+  },
+  {
+    "numero": "221",
+    "tema": "Planificación",
+    "refran": "El que se adelanta no tropieza",
+    "significado": "Planificar evita errores"
+  },
+  {
+    "numero": "222",
+    "tema": "Amor",
+    "refran": "Amar es dar sin esperar",
+    "significado": "El amor verdadero es generoso"
+  },
+  {
+    "numero": "223",
+    "tema": "Amistad",
+    "refran": "Una palabra sincera vale más que mil regalos",
+    "significado": "La amistad verdadera se expresa con honestidad"
+  },
+  {
+    "numero": "224",
+    "tema": "Familia",
+    "refran": "En familia, el dolor pesa menos",
+    "significado": "La familia alivia los momentos difíciles"
+  },
+  {
+    "numero": "225",
+    "tema": "Dinero",
+    "refran": "Gasta como si fueras pobre, ahorra como si fueras rico",
+    "significado": "Vivir con moderación da estabilidad"
+  },
+  {
+    "numero": "226",
+    "tema": "Tiempo",
+    "refran": "Cada día es una nueva página",
+    "significado": "El tiempo es una historia por escribir"
+  },
+  {
+    "numero": "227",
+    "tema": "Naturaleza",
+    "refran": "La flor se abre cuando se la cuida",
+    "significado": "La naturaleza florece con atención"
+  },
+  {
+    "numero": "228",
+    "tema": "Conocimiento",
+    "refran": "No hay edad para aprender",
+    "significado": "Siempre es tiempo de crecer"
+  },
+  {
+    "numero": "229",
+    "tema": "Moral",
+    "refran": "La moral no se compra ni se hereda",
+    "significado": "Debe cultivarse con actos"
+  },
+  {
+    "numero": "230",
+    "tema": "Suerte",
+    "refran": "Hasta la suerte se cansa de los que no actúan",
+    "significado": "La suerte también requiere acción"
+  },
+  {
+    "numero": "231",
+    "tema": "Experiencia",
+    "refran": "Solo quien ha caído sabe cómo levantarse",
+    "significado": "Los fracasos enseñan"
+  },
+  {
+    "numero": "232",
+    "tema": "Economía",
+    "refran": "El que presta sin cabeza, pierde con certeza",
+    "significado": "Hay que prestar con juicio"
+  },
+  {
+    "numero": "233",
+    "tema": "Clima",
+    "refran": "Si la montaña ruge, prepara tu casa",
+    "significado": "Prever el clima salva vidas"
+  },
+  {
+    "numero": "234",
+    "tema": "Sabiduría",
+    "refran": "Sabio es quien conoce sus límites",
+    "significado": "El autoconocimiento es sabiduría"
+  },
+  {
+    "numero": "235",
+    "tema": "Destino",
+    "refran": "Cada paso decide tu rumbo",
+    "significado": "Las decisiones construyen el destino"
+  },
+  {
+    "numero": "236",
+    "tema": "Ética",
+    "refran": "El que hace el mal, no duerme en paz",
+    "significado": "La conciencia pesa más que la ley"
+  },
+  {
+    "numero": "237",
+    "tema": "Soldador",
+    "refran": "Donde hay precisión, hay seguridad",
+    "significado": "Una soldadura correcta evita riesgos"
+  },
+  {
+    "numero": "238",
+    "tema": "Maestro",
+    "refran": "El buen maestro enciende mentes, no las llena",
+    "significado": "Motivar a pensar es mejor que solo enseñar"
+  },
+  {
+    "numero": "239",
+    "tema": "Trabajo",
+    "refran": "El trabajo dignifica cuando se hace con amor",
+    "significado": "Trabajar con pasión transforma"
+  },
+  {
+    "numero": "240",
+    "tema": "Vida",
+    "refran": "La vida es un camino, no una carrera",
+    "significado": "Hay que disfrutar el proceso"
+  },
+  {
+    "numero": "241",
+    "tema": "Salud",
+    "refran": "El descanso es parte del camino",
+    "significado": "La pausa también es necesaria para sanar"
+  },
+  {
+    "numero": "242",
+    "tema": "Esfuerzo",
+    "refran": "El que siembra en rocas, cosecha carácter",
+    "significado": "Los desafíos forman el espíritu"
+  },
+  {
+    "numero": "243",
+    "tema": "Perseverancia",
+    "refran": "El sol también sale después de muchas nubes",
+    "significado": "Tras la dificultad viene la luz"
+  },
+  {
+    "numero": "244",
+    "tema": "Planificación",
+    "refran": "Sin brújula, el barco se pierde",
+    "significado": "Planificar da dirección"
+  },
+  {
+    "numero": "245",
+    "tema": "Amor",
+    "refran": "El amor no se exige, se cultiva",
+    "significado": "El afecto se construye con tiempo"
+  },
+  {
+    "numero": "246",
+    "tema": "Amistad",
+    "refran": "Amigos son hermanos que elige el corazón",
+    "significado": "La amistad verdadera es familia elegida"
+  },
+  {
+    "numero": "247",
+    "tema": "Familia",
+    "refran": "La familia sostiene cuando el mundo cae",
+    "significado": "Es el refugio en los peores momentos"
+  },
+  {
+    "numero": "248",
+    "tema": "Dinero",
+    "refran": "Más vale sabiduría que fortuna",
+    "significado": "El conocimiento genera más valor"
+  },
+  {
+    "numero": "249",
+    "tema": "Tiempo",
+    "refran": "El tiempo justo es más valioso que el oro",
+    "significado": "Saber cuándo actuar es esencial"
+  },
+  {
+    "numero": "250",
+    "tema": "Naturaleza",
+    "refran": "La tierra no necesita al hombre, el hombre sí a la tierra",
+    "significado": "Debemos cuidar la naturaleza para sobrevivir"
+  },
+  {
+    "numero": "251",
+    "tema": "Conocimiento",
+    "refran": "Saber sin compartir es como sembrar sin cosechar",
+    "significado": "El conocimiento cobra valor cuando se difunde"
+  },
+  {
+    "numero": "252",
+    "tema": "Moral",
+    "refran": "El carácter se prueba en la oscuridad",
+    "significado": "La moral verdadera aparece sin testigos"
+  },
+  {
+    "numero": "253",
+    "tema": "Suerte",
+    "refran": "No llames suerte a lo que se gana con esfuerzo",
+    "significado": "El éxito fruto del trabajo no es azar"
+  },
+  {
+    "numero": "254",
+    "tema": "Experiencia",
+    "refran": "Los callos en las manos enseñan más que los libros",
+    "significado": "La práctica da lecciones únicas"
+  },
+  {
+    "numero": "255",
+    "tema": "Economía",
+    "refran": "Ahorrar es sembrar tranquilidad",
+    "significado": "Guardar recursos trae paz futura"
+  },
+  {
+    "numero": "256",
+    "tema": "Clima",
+    "refran": "La brisa calma antes de la tormenta enseña a observar",
+    "significado": "El clima tiene señales previas"
+  },
+  {
+    "numero": "257",
+    "tema": "Sabiduría",
+    "refran": "No hay sabio que no haya sido ignorante",
+    "significado": "La sabiduría nace de aprender"
+  },
+  {
+    "numero": "258",
+    "tema": "Destino",
+    "refran": "El destino es el mapa, pero tú eliges el camino",
+    "significado": "Las decisiones personales influyen"
+  },
+  {
+    "numero": "259",
+    "tema": "Ética",
+    "refran": "No vendas tu palabra por monedas",
+    "significado": "El valor personal está en la integridad"
+  },
+  {
+    "numero": "260",
+    "tema": "Soldador",
+    "refran": "Donde hay precisión, hay confianza",
+    "significado": "Una soldadura bien hecha genera seguridad"
+  },
+  {
+    "numero": "261",
+    "tema": "Maestro",
+    "refran": "El buen maestro enseña sin imponer",
+    "significado": "Educar es guiar, no obligar"
+  },
+  {
+    "numero": "262",
+    "tema": "Trabajo",
+    "refran": "El trabajo justo dignifica el alma",
+    "significado": "Trabajar con ética es honor"
+  },
+  {
+    "numero": "263",
+    "tema": "Vida",
+    "refran": "La vida no se gana, se merece",
+    "significado": "Cada día se construye con acciones"
+  },
+  {
+    "numero": "264",
+    "tema": "Salud",
+    "refran": "La mejor medicina es una mente tranquila",
+    "significado": "La salud mental es base del bienestar"
+  },
+  {
+    "numero": "265",
+    "tema": "Esfuerzo",
+    "refran": "El que nada contra corriente, llega más fuerte",
+    "significado": "Los retos fortalecen"
+  },
+  {
+    "numero": "266",
+    "tema": "Perseverancia",
+    "refran": "Caminando lento también se llega lejos",
+    "significado": "La constancia vence la prisa"
+  },
+  {
+    "numero": "267",
+    "tema": "Planificación",
+    "refran": "No navegues sin timón",
+    "significado": "La planificación evita el desorden"
+  },
+  {
+    "numero": "268",
+    "tema": "Amor",
+    "refran": "El amor verdadero no lastima",
+    "significado": "Quien ama de verdad cuida"
+  },
+  {
+    "numero": "269",
+    "tema": "Amistad",
+    "refran": "Un amigo no siempre habla, pero siempre está",
+    "significado": "La presencia vale más que las palabras"
+  },
+  {
+    "numero": "270",
+    "tema": "Familia",
+    "refran": "La familia es una raíz que da frutos eternos",
+    "significado": "De una buena base nace un buen futuro"
+  },
+  {
+    "numero": "271",
+    "tema": "Dinero",
+    "refran": "El dinero es buen sirviente, pero mal dueño",
+    "significado": "No debe dominar la vida"
+  },
+  {
+    "numero": "272",
+    "tema": "Tiempo",
+    "refran": "El tiempo perdido nunca se recupera",
+    "significado": "Cada minuto cuenta"
+  },
+  {
+    "numero": "273",
+    "tema": "Naturaleza",
+    "refran": "La tierra sonríe con flores",
+    "significado": "La naturaleza se expresa en belleza"
+  },
+  {
+    "numero": "274",
+    "tema": "Conocimiento",
+    "refran": "El conocimiento se gana, no se regala",
+    "significado": "Aprender requiere esfuerzo"
+  },
+  {
+    "numero": "275",
+    "tema": "Moral",
+    "refran": "Vive como si tu vida fuera ejemplo",
+    "significado": "Actuar con responsabilidad y ética"
+  },
+  {
+    "numero": "276",
+    "tema": "Suerte",
+    "refran": "Cuando la suerte te visite, invítala a quedarse",
+    "significado": "Aprovecha bien las oportunidades"
+  },
+  {
+    "numero": "277",
+    "tema": "Experiencia",
+    "refran": "Quien ha cruzado la tormenta, no teme la lluvia",
+    "significado": "El pasado fortalece"
+  },
+  {
+    "numero": "278",
+    "tema": "Economía",
+    "refran": "No gastes en lo que no necesitas",
+    "significado": "La economía empieza con decisiones sabias"
+  },
+  {
+    "numero": "279",
+    "tema": "Clima",
+    "refran": "No juzgues la nube sin ver la lluvia",
+    "significado": "Las apariencias pueden engañar"
+  },
+  {
+    "numero": "280",
+    "tema": "Sabiduría",
+    "refran": "La sabiduría entra por los oídos y se queda en el corazón",
+    "significado": "Escuchar es parte del aprender"
+  },
+  {
+    "numero": "281",
+    "tema": "Destino",
+    "refran": "El destino sin acción es solo un sueño",
+    "significado": "Necesita de decisiones reales"
+  },
+  {
+    "numero": "282",
+    "tema": "Ética",
+    "refran": "Ser íntegro cuando nadie mira es verdadera ética",
+    "significado": "La honestidad interna es la más importante"
+  },
+  {
+    "numero": "283",
+    "tema": "Soldador",
+    "refran": "Un buen soldador no deja rastro, solo firmeza",
+    "significado": "La excelencia es silenciosa pero firme"
+  },
+  {
+    "numero": "284",
+    "tema": "Maestro",
+    "refran": "Un maestro abre puertas que duran toda la vida",
+    "significado": "La educación transforma futuros"
+  },
+  {
+    "numero": "285",
+    "tema": "Trabajo",
+    "refran": "El trabajo constante vence el talento distraído",
+    "significado": "La disciplina supera la habilidad"
+  },
+  {
+    "numero": "286",
+    "tema": "Vida",
+    "refran": "Vivir no es correr, es caminar con sentido",
+    "significado": "La vida requiere dirección"
+  },
+  {
+    "numero": "287",
+    "tema": "Salud",
+    "refran": "Sin salud, todo pesa más",
+    "significado": "El bienestar físico lo facilita todo"
+  },
+  {
+    "numero": "288",
+    "tema": "Esfuerzo",
+    "refran": "Subir una montaña empieza con un paso",
+    "significado": "Todo gran logro empieza pequeño"
+  },
+  {
+    "numero": "289",
+    "tema": "Perseverancia",
+    "refran": "La constancia escribe la historia",
+    "significado": "Repetir con sentido genera éxito"
+  },
+  {
+    "numero": "290",
+    "tema": "Planificación",
+    "refran": "Planear es prever el futuro con sabiduría",
+    "significado": "Evita problemas y mejora decisiones"
+  },
+  {
+    "numero": "291",
+    "tema": "Amor",
+    "refran": "El amor crece donde se escucha",
+    "significado": "La atención fortalece el vínculo"
+  },
+  {
+    "numero": "292",
+    "tema": "Amistad",
+    "refran": "Una mirada amiga dice más que mil palabras",
+    "significado": "La complicidad es silenciosa"
+  },
+  {
+    "numero": "293",
+    "tema": "Familia",
+    "refran": "Quien tiene familia, tiene patria",
+    "significado": "La familia es base de pertenencia"
+  },
+  {
+    "numero": "294",
+    "tema": "Dinero",
+    "refran": "El oro no compra el cariño",
+    "significado": "Lo importante no se paga"
+  },
+  {
+    "numero": "295",
+    "tema": "Tiempo",
+    "refran": "A tiempo dicho, vale por dos",
+    "significado": "El momento oportuno potencia el valor"
+  },
+  {
+    "numero": "296",
+    "tema": "Naturaleza",
+    "refran": "Quien cuida un árbol, cuida el planeta",
+    "significado": "Los pequeños actos hacen la diferencia"
+  },
+  {
+    "numero": "297",
+    "tema": "Conocimiento",
+    "refran": "Aprender es una aventura sin fin",
+    "significado": "Nunca se deja de crecer"
+  },
+  {
+    "numero": "298",
+    "tema": "Moral",
+    "refran": "Haz lo correcto, aunque sea difícil",
+    "significado": "La moral se construye con coraje"
+  },
+  {
+    "numero": "299",
+    "tema": "Suerte",
+    "refran": "La suerte llega cuando te ve trabajando",
+    "significado": "Es el premio al esfuerzo"
+  },
+  {
+    "numero": "300",
+    "tema": "Experiencia",
+    "refran": "El sabio tropieza, pero cae mejor",
+    "significado": "Aprender también es saber caer"
+  },
+  {
+    "numero": "301",
+    "tema": "Economía",
+    "refran": "Gastar sin pensar es como sembrar sin agua",
+    "significado": "La mala administración no da frutos"
+  },
+  {
+    "numero": "302",
+    "tema": "Clima",
+    "refran": "Después del trueno, el cielo se aclara",
+    "significado": "Los momentos difíciles siempre pasan"
+  },
+  {
+    "numero": "303",
+    "tema": "Sabiduría",
+    "refran": "El sabio pregunta, el necio afirma",
+    "significado": "El conocimiento empieza con la duda"
+  },
+  {
+    "numero": "304",
+    "tema": "Destino",
+    "refran": "Quien no arriesga, no traza su camino",
+    "significado": "El destino se construye con decisiones valientes"
+  },
+  {
+    "numero": "305",
+    "tema": "Ética",
+    "refran": "La verdad no grita, se sostiene",
+    "significado": "La ética se muestra en hechos, no palabras"
+  },
+  {
+    "numero": "306",
+    "tema": "Soldador",
+    "refran": "El calor del soldador une lo que el tiempo separó",
+    "significado": "La soldadura puede reparar y reforzar"
+  },
+  {
+    "numero": "307",
+    "tema": "Maestro",
+    "refran": "El mejor maestro deja huella sin dejar heridas",
+    "significado": "Educar es guiar con respeto"
+  },
+  {
+    "numero": "308",
+    "tema": "Trabajo",
+    "refran": "El sudor del hoy es la semilla del mañana",
+    "significado": "El esfuerzo tiene recompensa futura"
+  },
+  {
+    "numero": "309",
+    "tema": "Vida",
+    "refran": "La vida es un eco, devuelve lo que das",
+    "significado": "Recibimos lo que ofrecemos"
+  },
+  {
+    "numero": "310",
+    "tema": "Salud",
+    "refran": "Quien descansa, se fortalece",
+    "significado": "El descanso recupera el cuerpo y la mente"
+  },
+  {
+    "numero": "311",
+    "tema": "Esfuerzo",
+    "refran": "Sin lucha no hay historia",
+    "significado": "El esfuerzo deja legado"
+  },
+  {
+    "numero": "312",
+    "tema": "Perseverancia",
+    "refran": "Las gotas constantes perforan la piedra",
+    "significado": "La perseverancia supera cualquier obstáculo"
+  },
+  {
+    "numero": "313",
+    "tema": "Planificación",
+    "refran": "Planear es sembrar éxito",
+    "significado": "La organización es base del logro"
+  },
+  {
+    "numero": "314",
+    "tema": "Amor",
+    "refran": "El amor crece con actos, no con promesas",
+    "significado": "La acción es prueba de afecto"
+  },
+  {
+    "numero": "315",
+    "tema": "Amistad",
+    "refran": "Amistad es compartir el silencio sin sentirse solo",
+    "significado": "La conexión profunda no siempre necesita palabras"
+  },
+  {
+    "numero": "316",
+    "tema": "Familia",
+    "refran": "La familia es donde el corazón encuentra hogar",
+    "significado": "El afecto familiar es irremplazable"
+  },
+  {
+    "numero": "317",
+    "tema": "Dinero",
+    "refran": "Quien vive para el oro, muere vacío",
+    "significado": "El dinero no llena el alma"
+  },
+  {
+    "numero": "318",
+    "tema": "Tiempo",
+    "refran": "El tiempo no espera, actúa",
+    "significado": "Aprovechar el momento es sabio"
+  },
+  {
+    "numero": "319",
+    "tema": "Naturaleza",
+    "refran": "Quien tala un árbol, corta su propio futuro",
+    "significado": "La destrucción de la naturaleza afecta a todos"
+  },
+  {
+    "numero": "320",
+    "tema": "Conocimiento",
+    "refran": "El saber abre puertas que la fuerza no puede",
+    "significado": "El conocimiento brinda oportunidades"
+  },
+  {
+    "numero": "321",
+    "tema": "Moral",
+    "refran": "Actúa como si cada acción fuera ejemplo",
+    "significado": "La moral se construye día a día"
+  },
+  {
+    "numero": "322",
+    "tema": "Suerte",
+    "refran": "La suerte prefiere a los que están preparados",
+    "significado": "La preparación atrae oportunidades"
+  },
+  {
+    "numero": "323",
+    "tema": "Experiencia",
+    "refran": "Las arrugas son mapas del camino recorrido",
+    "significado": "La edad trae sabiduría"
+  },
+  {
+    "numero": "324",
+    "tema": "Economía",
+    "refran": "El ahorro es el hermano gemelo de la libertad",
+    "significado": "Ahorrar permite elegir"
+  },
+  {
+    "numero": "325",
+    "tema": "Clima",
+    "refran": "El viento cambia, pero las raíces permanecen",
+    "significado": "Adaptarse sin perder la esencia"
+  },
+  {
+    "numero": "326",
+    "tema": "Sabiduría",
+    "refran": "El sabio aprende incluso de su enemigo",
+    "significado": "Toda experiencia tiene valor"
+  },
+  {
+    "numero": "327",
+    "tema": "Destino",
+    "refran": "El destino se escribe con las decisiones del presente",
+    "significado": "Cada acción construye el mañana"
+  },
+  {
+    "numero": "328",
+    "tema": "Ética",
+    "refran": "Haz lo correcto aunque pierdas",
+    "significado": "La ética no depende del resultado"
+  },
+  {
+    "numero": "329",
+    "tema": "Soldador",
+    "refran": "El alma del metal se une con la pasión del soldador",
+    "significado": "El trabajo hecho con entrega perdura"
+  },
+  {
+    "numero": "330",
+    "tema": "Maestro",
+    "refran": "El maestro abre la mente, el alumno elige caminar",
+    "significado": "La enseñanza guía, no impone"
+  },
+  {
+    "numero": "331",
+    "tema": "Trabajo",
+    "refran": "Trabajar sin propósito es cavar sin destino",
+    "significado": "Es mejor trabajar con sentido"
+  },
+  {
+    "numero": "332",
+    "tema": "Vida",
+    "refran": "Vivir es transformar el dolor en sabiduría",
+    "significado": "Las experiencias nos forman"
+  },
+  {
+    "numero": "333",
+    "tema": "Salud",
+    "refran": "Cuerpo activo, mente despierta",
+    "significado": "La salud física influye en la mental"
+  },
+  {
+    "numero": "334",
+    "tema": "Esfuerzo",
+    "refran": "La cima no se alcanza sin callos",
+    "significado": "El esfuerzo físico y mental es clave"
+  },
+  {
+    "numero": "335",
+    "tema": "Perseverancia",
+    "refran": "Quien resiste, vence",
+    "significado": "La persistencia supera la dificultad"
+  },
+  {
+    "numero": "336",
+    "tema": "Planificación",
+    "refran": "El mapa es amigo del caminante",
+    "significado": "Planear facilita el avance"
+  },
+  {
+    "numero": "337",
+    "tema": "Amor",
+    "refran": "Amar es entender sin palabras",
+    "significado": "El amor se expresa más allá del lenguaje"
+  },
+  {
+    "numero": "338",
+    "tema": "Amistad",
+    "refran": "Un buen amigo es como una sombra en el desierto",
+    "significado": "Presencia valiosa en momentos difíciles"
+  },
+  {
+    "numero": "339",
+    "tema": "Familia",
+    "refran": "La familia es la brújula del alma",
+    "significado": "Nos guía en momentos de duda"
+  },
+  {
+    "numero": "340",
+    "tema": "Dinero",
+    "refran": "Gana con honor o no ganes",
+    "significado": "La riqueza no justifica la falta de principios"
+  },
+  {
+    "numero": "341",
+    "tema": "Tiempo",
+    "refran": "El reloj no retrocede, pero sí enseña",
+    "significado": "Cada instante tiene una lección"
+  },
+  {
+    "numero": "342",
+    "tema": "Naturaleza",
+    "refran": "El canto del ave anuncia la esperanza",
+    "significado": "La naturaleza transmite paz y guía"
+  },
+  {
+    "numero": "343",
+    "tema": "Conocimiento",
+    "refran": "Leer un libro es conversar con siglos",
+    "significado": "Los libros traen voces del pasado"
+  },
+  {
+    "numero": "344",
+    "tema": "Moral",
+    "refran": "No hagas lo que no quieres que te hagan",
+    "significado": "La moral se basa en la empatía"
+  },
+  {
+    "numero": "345",
+    "tema": "Suerte",
+    "refran": "La suerte es la mezcla de oportunidad y preparación",
+    "significado": "Debes estar listo para aprovecharla"
+  },
+  {
+    "numero": "346",
+    "tema": "Experiencia",
+    "refran": "La experiencia no se compra, se vive",
+    "significado": "Sólo quien vive aprende"
+  },
+  {
+    "numero": "347",
+    "tema": "Economía",
+    "refran": "El que no cuida lo poco, pierde lo mucho",
+    "significado": "La disciplina financiera es fundamental"
+  },
+  {
+    "numero": "348",
+    "tema": "Clima",
+    "refran": "El clima cambia, la tierra se adapta",
+    "significado": "Resiliencia ante el entorno"
+  },
+  {
+    "numero": "349",
+    "tema": "Sabiduría",
+    "refran": "La sabiduría es el arte de saber cuándo hablar",
+    "significado": "No todo requiere respuesta"
+  },
+  {
+    "numero": "350",
+    "tema": "Destino",
+    "refran": "No hay destino sin pasos",
+    "significado": "Debes avanzar para llegar"
+  },
+  {
+    "numero": "351",
+    "tema": "Ética",
+    "refran": "La ética florece donde hay respeto",
+    "significado": "El respeto mutuo es base de lo correcto"
+  },
+  {
+    "numero": "352",
+    "tema": "Soldador",
+    "refran": "Una buena soldadura es como un buen carácter: firme y discreto",
+    "significado": "Lo bien hecho no necesita mostrarse"
+  },
+  {
+    "numero": "353",
+    "tema": "Maestro",
+    "refran": "El mejor maestro es el que nunca deja de aprender",
+    "significado": "La enseñanza nace del deseo constante de saber"
+  },
+  {
+    "numero": "354",
+    "tema": "Trabajo",
+    "refran": "Trabaja con propósito, no por obligación",
+    "significado": "El sentido del trabajo mejora los resultados"
+  },
+  {
+    "numero": "355",
+    "tema": "Vida",
+    "refran": "La vida no se entiende, se vive",
+    "significado": "Hay que experimentar para comprender"
+  },
+  {
+    "numero": "356",
+    "tema": "Salud",
+    "refran": "La sonrisa también es medicina",
+    "significado": "El bienestar emocional influye en la salud física"
+  },
+  {
+    "numero": "357",
+    "tema": "Esfuerzo",
+    "refran": "Los grandes logros se construyen en silencio",
+    "significado": "El esfuerzo constante no necesita aplausos"
+  },
+  {
+    "numero": "358",
+    "tema": "Perseverancia",
+    "refran": "El éxito es hijo de la paciencia",
+    "significado": "La perseverancia es esencial para alcanzar metas"
+  },
+  {
+    "numero": "359",
+    "tema": "Planificación",
+    "refran": "El que planea bien, trabaja menos",
+    "significado": "Una buena estrategia reduce esfuerzo"
+  },
+  {
+    "numero": "360",
+    "tema": "Amor",
+    "refran": "El amor se siente, no se impone",
+    "significado": "No se puede obligar el afecto"
+  },
+  {
+    "numero": "361",
+    "tema": "Amistad",
+    "refran": "Un amigo verdadero brilla en la oscuridad",
+    "significado": "La verdadera amistad aparece en la dificultad"
+  },
+  {
+    "numero": "362",
+    "tema": "Familia",
+    "refran": "La familia no se elige, pero se cuida",
+    "significado": "Debemos proteger el vínculo familiar"
+  },
+  {
+    "numero": "363",
+    "tema": "Dinero",
+    "refran": "El dinero sin principios trae pobreza moral",
+    "significado": "La riqueza sin ética es vacía"
+  },
+  {
+    "numero": "364",
+    "tema": "Tiempo",
+    "refran": "El tiempo bien usado es un tesoro invisible",
+    "significado": "Lo bien aprovechado vale más que el oro"
+  },
+  {
+    "numero": "365",
+    "tema": "Naturaleza",
+    "refran": "No heredes problemas, planta soluciones",
+    "significado": "Cuida la tierra para futuras generaciones"
+  },
+  {
+    "numero": "366",
+    "tema": "Conocimiento",
+    "refran": "El que deja de aprender, empieza a ignorar",
+    "significado": "El conocimiento debe renovarse constantemente"
+  },
+  {
+    "numero": "367",
+    "tema": "Moral",
+    "refran": "Sé el bien que esperas ver",
+    "significado": "El cambio moral empieza por uno mismo"
+  },
+  {
+    "numero": "368",
+    "tema": "Suerte",
+    "refran": "La suerte favorece a los que no se rinden",
+    "significado": "La persistencia atrae oportunidades"
+  },
+  {
+    "numero": "369",
+    "tema": "Experiencia",
+    "refran": "Quien camina mucho, aprende más",
+    "significado": "La experiencia crece con el camino recorrido"
+  },
+  {
+    "numero": "370",
+    "tema": "Economía",
+    "refran": "El que desperdicia, empobrece",
+    "significado": "La economía nace del cuidado"
+  },
+  {
+    "numero": "371",
+    "tema": "Clima",
+    "refran": "No maldigas la lluvia si no sembraste",
+    "significado": "Aprovecha las condiciones que la naturaleza ofrece"
+  },
+  {
+    "numero": "372",
+    "tema": "Sabiduría",
+    "refran": "El sabio usa palabras como semillas",
+    "significado": "Habla solo lo que puede crecer"
+  },
+  {
+    "numero": "373",
+    "tema": "Destino",
+    "refran": "El destino se teje con las decisiones diarias",
+    "significado": "Cada día define tu camino"
+  },
+  {
+    "numero": "374",
+    "tema": "Ética",
+    "refran": "Tu palabra vale más que tu firma",
+    "significado": "El compromiso ético es más fuerte que el legal"
+  },
+  {
+    "numero": "375",
+    "tema": "Soldador",
+    "refran": "El metal fuerte nace del fuego preciso",
+    "significado": "El buen trabajo técnico requiere control"
+  },
+  {
+    "numero": "376",
+    "tema": "Maestro",
+    "refran": "Educar es sembrar en suelo fértil",
+    "significado": "La enseñanza florece en mentes abiertas"
+  },
+  {
+    "numero": "377",
+    "tema": "Trabajo",
+    "refran": "Trabajar con pasión es vivir dos veces",
+    "significado": "La motivación da energía"
+  },
+  {
+    "numero": "378",
+    "tema": "Vida",
+    "refran": "La vida no es una carrera, es una danza",
+    "significado": "No se trata de velocidad, sino de ritmo"
+  },
+  {
+    "numero": "379",
+    "tema": "Salud",
+    "refran": "Dormir bien es la mejor receta",
+    "significado": "El descanso mejora la salud física y mental"
+  },
+  {
+    "numero": "380",
+    "tema": "Esfuerzo",
+    "refran": "La perseverancia construye caminos donde no los hay",
+    "significado": "El esfuerzo abre nuevas rutas"
+  },
+  {
+    "numero": "381",
+    "tema": "Perseverancia",
+    "refran": "No te detengas hasta estar orgulloso",
+    "significado": "La constancia te lleva más lejos que el talento"
+  },
+  {
+    "numero": "382",
+    "tema": "Planificación",
+    "refran": "Una mente ordenada anticipa la victoria",
+    "significado": "La previsión da ventaja"
+  },
+  {
+    "numero": "383",
+    "tema": "Amor",
+    "refran": "Donde hay amor, hay sentido",
+    "significado": "El amor da propósito a la vida"
+  },
+  {
+    "numero": "384",
+    "tema": "Amistad",
+    "refran": "La amistad verdadera no se mide en tiempo",
+    "significado": "Lo importante es la calidad del vínculo"
+  },
+  {
+    "numero": "385",
+    "tema": "Familia",
+    "refran": "Una familia unida puede resistir cualquier tormenta",
+    "significado": "El apoyo familiar fortalece"
+  },
+  {
+    "numero": "386",
+    "tema": "Dinero",
+    "refran": "El dinero mal ganado, pronto se va",
+    "significado": "Lo que se obtiene sin ética no dura"
+  },
+  {
+    "numero": "387",
+    "tema": "Tiempo",
+    "refran": "El tiempo invertido en amor no se pierde",
+    "significado": "Dedicar tiempo a los afectos es valioso"
+  },
+  {
+    "numero": "388",
+    "tema": "Naturaleza",
+    "refran": "Si respetas la naturaleza, ella te cuida",
+    "significado": "La armonía ambiental trae bienestar"
+  },
+  {
+    "numero": "389",
+    "tema": "Conocimiento",
+    "refran": "La sabiduría no se hereda, se conquista",
+    "significado": "Hay que esforzarse por aprender"
+  },
+  {
+    "numero": "390",
+    "tema": "Moral",
+    "refran": "Hacer el bien es una elección diaria",
+    "significado": "La moral se fortalece con la práctica"
+  },
+  {
+    "numero": "391",
+    "tema": "Suerte",
+    "refran": "Quien siembra bien, cosecha incluso suerte",
+    "significado": "El esfuerzo genera buena fortuna"
+  },
+  {
+    "numero": "392",
+    "tema": "Experiencia",
+    "refran": "El dolor enseña donde la palabra no alcanza",
+    "significado": "Las experiencias difíciles dejan grandes lecciones"
+  },
+  {
+    "numero": "393",
+    "tema": "Economía",
+    "refran": "Invertir en conocimiento da el mejor interés",
+    "significado": "El aprendizaje es la mejor inversión"
+  },
+  {
+    "numero": "394",
+    "tema": "Clima",
+    "refran": "El sol no tarda para siempre",
+    "significado": "Todo clima cambia con el tiempo"
+  },
+  {
+    "numero": "395",
+    "tema": "Sabiduría",
+    "refran": "El sabio no busca seguidores, deja huella",
+    "significado": "La sabiduría inspira"
+  },
+  {
+    "numero": "396",
+    "tema": "Destino",
+    "refran": "Si no eliges tu camino, alguien lo hará por ti",
+    "significado": "Decidir tu destino es tu responsabilidad"
+  },
+  {
+    "numero": "397",
+    "tema": "Ética",
+    "refran": "La honestidad no necesita aplausos",
+    "significado": "El valor está en hacer lo correcto sin reconocimiento"
+  },
+  {
+    "numero": "398",
+    "tema": "Soldador",
+    "refran": "Soldar es unir con precisión y respeto",
+    "significado": "La técnica y el cuidado son claves"
+  },
+  {
+    "numero": "399",
+    "tema": "Maestro",
+    "refran": "El verdadero maestro enciende la chispa del cambio",
+    "significado": "Inspirar es más que enseñar"
+  },
+  {
+    "numero": "400",
+    "tema": "Trabajo",
+    "refran": "Trabaja como si todo dependiera de ti",
+    "significado": "La responsabilidad personal impulsa el esfuerzo"
+  },
+  {
+    "numero": "401",
+    "tema": "Vida",
+    "refran": "Vivir es aprender a soltar",
+    "significado": "La vida fluye mejor cuando dejamos ir lo que no sirve"
+  },
+  {
+    "numero": "402",
+    "tema": "Salud",
+    "refran": "Una mente tranquila cura más que mil pastillas",
+    "significado": "La calma mental favorece la salud"
+  },
+  {
+    "numero": "403",
+    "tema": "Esfuerzo",
+    "refran": "El bambú crece años en silencio antes de brotar alto",
+    "significado": "El esfuerzo invisible prepara grandes logros"
+  },
+  {
+    "numero": "404",
+    "tema": "Perseverancia",
+    "refran": "El que sigue picando, rompe la piedra",
+    "significado": "La constancia vence a lo imposible"
+  },
+  {
+    "numero": "405",
+    "tema": "Planificación",
+    "refran": "La flecha acierta si el arco es firme",
+    "significado": "Una buena preparación mejora los resultados"
+  },
+  {
+    "numero": "406",
+    "tema": "Amor",
+    "refran": "El amor verdadero es como el río: constante y firme",
+    "significado": "El amor se sostiene con persistencia"
+  },
+  {
+    "numero": "407",
+    "tema": "Amistad",
+    "refran": "Amigo es quien cuida tu nombre cuando no estás",
+    "significado": "La lealtad es el alma de la amistad"
+  },
+  {
+    "numero": "408",
+    "tema": "Familia",
+    "refran": "Quien honra a su madre, vive en paz",
+    "significado": "El respeto familiar trae equilibrio emocional"
+  },
+  {
+    "numero": "409",
+    "tema": "Dinero",
+    "refran": "El que solo persigue oro, pierde el alma",
+    "significado": "La codicia daña los valores"
+  },
+  {
+    "numero": "410",
+    "tema": "Tiempo",
+    "refran": "Un minuto de ira destruye horas de calma",
+    "significado": "El control emocional ahorra tiempo y conflicto"
+  },
+  {
+    "numero": "411",
+    "tema": "Naturaleza",
+    "refran": "El árbol no niega sombra al leñador",
+    "significado": "La naturaleza es generosa incluso con quien la daña"
+  },
+  {
+    "numero": "412",
+    "tema": "Conocimiento",
+    "refran": "El sabio se inclina para aprender",
+    "significado": "La humildad abre la puerta al saber"
+  },
+  {
+    "numero": "413",
+    "tema": "Moral",
+    "refran": "Quien daña a otros, se daña a sí mismo",
+    "significado": "La moral refleja la relación con uno mismo"
+  },
+  {
+    "numero": "414",
+    "tema": "Suerte",
+    "refran": "Cuando el tigre duerme, el ratón baila",
+    "significado": "La suerte cambia con las circunstancias"
+  },
+  {
+    "numero": "415",
+    "tema": "Experiencia",
+    "refran": "Una quemadura enseña más que una advertencia",
+    "significado": "El error vivido deja más lección que el consejo"
+  },
+  {
+    "numero": "416",
+    "tema": "Economía",
+    "refran": "El arroz que se desperdicia hoy, faltará mañana",
+    "significado": "La economía es también previsión"
+  },
+  {
+    "numero": "417",
+    "tema": "Clima",
+    "refran": "Cuando el cielo llora, la tierra canta",
+    "significado": "Las lluvias nutren la naturaleza"
+  },
+  {
+    "numero": "418",
+    "tema": "Sabiduría",
+    "refran": "La sabiduría no hace ruido",
+    "significado": "El saber no necesita alardes"
+  },
+  {
+    "numero": "419",
+    "tema": "Destino",
+    "refran": "No puedes evitar la ola, pero puedes aprender a nadar",
+    "significado": "El destino puede adaptarse con habilidad"
+  },
+  {
+    "numero": "420",
+    "tema": "Ética",
+    "refran": "La rectitud no cambia con el viento",
+    "significado": "La ética no debe variar por presión externa"
+  },
+  {
+    "numero": "421",
+    "tema": "Soldador",
+    "refran": "Un buen soldador no une, crea futuro",
+    "significado": "Su labor garantiza estructura y progreso"
+  },
+  {
+    "numero": "422",
+    "tema": "Maestro",
+    "refran": "El maestro deja huella donde el conocimiento germina",
+    "significado": "La enseñanza se manifiesta cuando el alumno florece"
+  },
+  {
+    "numero": "423",
+    "tema": "Trabajo",
+    "refran": "La hormiga no descansa, y nunca le falta",
+    "significado": "El trabajo constante asegura el sustento"
+  },
+  {
+    "numero": "424",
+    "tema": "Vida",
+    "refran": "Quien observa el agua, aprende a fluir",
+    "significado": "La vida requiere flexibilidad"
+  },
+  {
+    "numero": "425",
+    "tema": "Salud",
+    "refran": "El cuerpo avisa lo que la mente calla",
+    "significado": "Las emociones reprimidas afectan la salud"
+  },
+  {
+    "numero": "426",
+    "tema": "Esfuerzo",
+    "refran": "Sube como tortuga, pero no pares",
+    "significado": "La velocidad no importa, sí la continuidad"
+  },
+  {
+    "numero": "427",
+    "tema": "Perseverancia",
+    "refran": "La lluvia constante hace crecer el campo",
+    "significado": "El éxito requiere repetición"
+  },
+  {
+    "numero": "428",
+    "tema": "Planificación",
+    "refran": "El que no prepara el techo, se moja con la lluvia",
+    "significado": "La falta de previsión trae problemas"
+  },
+  {
+    "numero": "429",
+    "tema": "Amor",
+    "refran": "El amor sincero no se promete, se demuestra",
+    "significado": "El afecto verdadero se actúa"
+  },
+  {
+    "numero": "430",
+    "tema": "Amistad",
+    "refran": "Los verdaderos amigos no necesitan invitación",
+    "significado": "La cercanía se basa en confianza"
+  },
+  {
+    "numero": "431",
+    "tema": "Familia",
+    "refran": "Una casa sin unión es solo ladrillo",
+    "significado": "La familia es más que estructura física"
+  },
+  {
+    "numero": "432",
+    "tema": "Dinero",
+    "refran": "Demasiado oro pesa más que ayuda",
+    "significado": "El exceso de riqueza puede estorbar"
+  },
+  {
+    "numero": "433",
+    "tema": "Tiempo",
+    "refran": "No persigas el reloj, organiza tu día",
+    "significado": "La gestión del tiempo es clave"
+  },
+  {
+    "numero": "434",
+    "tema": "Naturaleza",
+    "refran": "La montaña no se mueve, pero enseña",
+    "significado": "El entorno natural tiene lecciones profundas"
+  },
+  {
+    "numero": "435",
+    "tema": "Conocimiento",
+    "refran": "Escuchar al anciano es como leer mil libros",
+    "significado": "La experiencia oral es gran fuente de saber"
+  },
+  {
+    "numero": "436",
+    "tema": "Moral",
+    "refran": "Una acción buena vale más que mil sermones",
+    "significado": "La moral se demuestra actuando"
+  },
+  {
+    "numero": "437",
+    "tema": "Suerte",
+    "refran": "El pez que salta, arriesga pero avanza",
+    "significado": "La suerte acompaña al valiente"
+  },
+  {
+    "numero": "438",
+    "tema": "Experiencia",
+    "refran": "Solo el que ha subido sabe cuán alta es la montaña",
+    "significado": "La vivencia directa da perspectiva"
+  },
+  {
+    "numero": "439",
+    "tema": "Economía",
+    "refran": "Un puñado guardado hoy es un plato lleno mañana",
+    "significado": "El ahorro asegura el futuro"
+  },
+  {
+    "numero": "440",
+    "tema": "Clima",
+    "refran": "No juzgues el día por una nube",
+    "significado": "Un mal momento no define el todo"
+  },
+  {
+    "numero": "441",
+    "tema": "Sabiduría",
+    "refran": "El sabio usa pocas palabras y muchos actos",
+    "significado": "La sabiduría es práctica"
+  },
+  {
+    "numero": "442",
+    "tema": "Destino",
+    "refran": "Tu destino florece donde plantas tu esfuerzo",
+    "significado": "Las acciones definen el futuro"
+  },
+  {
+    "numero": "443",
+    "tema": "Ética",
+    "refran": "El camino corto rara vez es el correcto",
+    "significado": "Lo fácil no siempre es lo justo"
+  },
+  {
+    "numero": "444",
+    "tema": "Soldador",
+    "refran": "Sin calor no hay unión",
+    "significado": "El proceso correcto es esencial en soldadura"
+  },
+  {
+    "numero": "445",
+    "tema": "Maestro",
+    "refran": "El maestro enseña más con su silencio que con su voz",
+    "significado": "El ejemplo supera a las palabras"
+  },
+  {
+    "numero": "446",
+    "tema": "Trabajo",
+    "refran": "El que levanta antes que el sol, come dos veces",
+    "significado": "El trabajo temprano da ventaja"
+  },
+  {
+    "numero": "447",
+    "tema": "Vida",
+    "refran": "La vida enseña sin avisar",
+    "significado": "Cada experiencia es una lección"
+  },
+  {
+    "numero": "448",
+    "tema": "Salud",
+    "refran": "Respira profundo y sanarás",
+    "significado": "La respiración calma cuerpo y mente"
+  },
+  {
+    "numero": "449",
+    "tema": "Esfuerzo",
+    "refran": "La roca no se rompe por un solo golpe",
+    "significado": "El esfuerzo repetido vence la dificultad"
+  },
+  {
+    "numero": "450",
+    "tema": "Perseverancia",
+    "refran": "Paso a paso también se conquista la cima",
+    "significado": "No importa la velocidad, sino no detenerse"
+  },
+  {
+    "numero": "451",
+    "tema": "Planificación",
+    "refran": "El que no traza su camino, camina en círculos",
+    "significado": "Sin planificación no hay avance"
+  },
+  {
+    "numero": "452",
+    "tema": "Amor",
+    "refran": "El amor no se compra, se gana con gestos",
+    "significado": "El afecto se demuestra con acciones, no bienes"
+  },
+  {
+    "numero": "453",
+    "tema": "Amistad",
+    "refran": "Un amigo sincero vale más que mil conocidos",
+    "significado": "La calidad de la amistad es más importante que la cantidad"
+  },
+  {
+    "numero": "454",
+    "tema": "Familia",
+    "refran": "Donde hay familia, hay fuerza",
+    "significado": "El apoyo familiar otorga valor en tiempos difíciles"
+  },
+  {
+    "numero": "455",
+    "tema": "Dinero",
+    "refran": "El dinero sin control es como agua entre los dedos",
+    "significado": "La mala administración lleva a la pérdida"
+  },
+  {
+    "numero": "456",
+    "tema": "Tiempo",
+    "refran": "No se recupera el amanecer que no se disfrutó",
+    "significado": "El tiempo que pasa no vuelve"
+  },
+  {
+    "numero": "457",
+    "tema": "Naturaleza",
+    "refran": "La naturaleza no grita, pero enseña",
+    "significado": "El entorno natural da lecciones silenciosas"
+  },
+  {
+    "numero": "458",
+    "tema": "Conocimiento",
+    "refran": "Saber mucho y no usarlo es como tener oro enterrado",
+    "significado": "El conocimiento debe aplicarse"
+  },
+  {
+    "numero": "459",
+    "tema": "Moral",
+    "refran": "Haz lo correcto, aunque cueste",
+    "significado": "La integridad se prueba en la dificultad"
+  },
+  {
+    "numero": "460",
+    "tema": "Suerte",
+    "refran": "La suerte acompaña al preparado",
+    "significado": "Hay que estar listo para recibirla"
+  },
+  {
+    "numero": "461",
+    "tema": "Experiencia",
+    "refran": "El que más ha vivido, más ha aprendido",
+    "significado": "La experiencia trae sabiduría"
+  },
+  {
+    "numero": "462",
+    "tema": "Economía",
+    "refran": "No gastes hoy lo que no sabes si ganarás mañana",
+    "significado": "La prudencia financiera es clave"
+  },
+  {
+    "numero": "463",
+    "tema": "Clima",
+    "refran": "Si la tierra calla, la lluvia hablará",
+    "significado": "Los ciclos naturales se manifiestan a su tiempo"
+  },
+  {
+    "numero": "464",
+    "tema": "Sabiduría",
+    "refran": "El sabio no presume, enseña con humildad",
+    "significado": "La verdadera sabiduría es discreta"
+  },
+  {
+    "numero": "465",
+    "tema": "Destino",
+    "refran": "Tu destino es el reflejo de tus decisiones",
+    "significado": "Tú eliges tu camino con cada paso"
+  },
+  {
+    "numero": "466",
+    "tema": "Ética",
+    "refran": "No hay camino fácil hacia lo correcto",
+    "significado": "Actuar bien requiere esfuerzo"
+  },
+  {
+    "numero": "467",
+    "tema": "Soldador",
+    "refran": "Una soldadura bien hecha es silencio que dura años",
+    "significado": "La calidad no siempre se nota a simple vista"
+  },
+  {
+    "numero": "468",
+    "tema": "Maestro",
+    "refran": "El buen maestro deja sabiduría, no dependencia",
+    "significado": "Educar es empoderar"
+  },
+  {
+    "numero": "469",
+    "tema": "Trabajo",
+    "refran": "El trabajo bien hecho se reconoce sin firmarlo",
+    "significado": "La excelencia habla por sí sola"
+  },
+  {
+    "numero": "470",
+    "tema": "Vida",
+    "refran": "La vida es una siembra diaria",
+    "significado": "Cada acción deja huella"
+  },
+  {
+    "numero": "471",
+    "tema": "Salud",
+    "refran": "La salud se construye en el plato y se mantiene en el alma",
+    "significado": "Alimentación y bienestar emocional son claves"
+  },
+  {
+    "numero": "472",
+    "tema": "Esfuerzo",
+    "refran": "El que trepa la montaña, aprecia más la vista",
+    "significado": "El sacrificio da valor al logro"
+  },
+  {
+    "numero": "473",
+    "tema": "Perseverancia",
+    "refran": "La meta no está lejos, solo hay que seguir",
+    "significado": "La constancia vence la distancia"
+  },
+  {
+    "numero": "474",
+    "tema": "Planificación",
+    "refran": "Sin mapa, hasta el sabio se pierde",
+    "significado": "Tener un plan orienta cualquier camino"
+  },
+  {
+    "numero": "475",
+    "tema": "Amor",
+    "refran": "El amor se alimenta de respeto, no de control",
+    "significado": "El cariño verdadero no domina"
+  },
+  {
+    "numero": "476",
+    "tema": "Amistad",
+    "refran": "La amistad verdadera sobrevive al tiempo y la distancia",
+    "significado": "El vínculo real perdura"
+  },
+  {
+    "numero": "477",
+    "tema": "Familia",
+    "refran": "Una familia unida es una muralla contra la adversidad",
+    "significado": "El hogar brinda fortaleza"
+  },
+  {
+    "numero": "478",
+    "tema": "Dinero",
+    "refran": "La riqueza sin valores es miseria disfrazada",
+    "significado": "El dinero no reemplaza la ética"
+  },
+  {
+    "numero": "479",
+    "tema": "Tiempo",
+    "refran": "Aprovecha hoy, mañana es un misterio",
+    "significado": "El presente es lo único seguro"
+  },
+  {
+    "numero": "480",
+    "tema": "Naturaleza",
+    "refran": "La tierra escucha al que la respeta",
+    "significado": "El cuidado ambiental devuelve equilibrio"
+  },
+  {
+    "numero": "481",
+    "tema": "Conocimiento",
+    "refran": "La mente es un campo, siembra libros",
+    "significado": "Aprender enriquece el pensamiento"
+  },
+  {
+    "numero": "482",
+    "tema": "Moral",
+    "refran": "El carácter se forja en las decisiones difíciles",
+    "significado": "Las acciones definen la moral"
+  },
+  {
+    "numero": "483",
+    "tema": "Suerte",
+    "refran": "La suerte es la consecuencia de tus pasos",
+    "significado": "Las oportunidades nacen de tus actos"
+  },
+  {
+    "numero": "484",
+    "tema": "Experiencia",
+    "refran": "Cada herida es una lección escrita en piel",
+    "significado": "El dolor enseña profundamente"
+  },
+  {
+    "numero": "485",
+    "tema": "Economía",
+    "refran": "El que administra bien, nunca teme al futuro",
+    "significado": "La buena gestión da tranquilidad"
+  },
+  {
+    "numero": "486",
+    "tema": "Clima",
+    "refran": "El viento cambia, pero no se detiene",
+    "significado": "Hay que adaptarse a las variaciones"
+  },
+  {
+    "numero": "487",
+    "tema": "Sabiduría",
+    "refran": "El sabio sabe cuándo callar",
+    "significado": "La prudencia es parte del saber"
+  },
+  {
+    "numero": "488",
+    "tema": "Destino",
+    "refran": "No hay destino sin decisión",
+    "significado": "Escoger es construir tu camino"
+  },
+  {
+    "numero": "489",
+    "tema": "Ética",
+    "refran": "La ética se prueba cuando nadie observa",
+    "significado": "La integridad es interna"
+  },
+  {
+    "numero": "490",
+    "tema": "Soldador",
+    "refran": "El soldador forja estructuras que sostienen sueños",
+    "significado": "Su trabajo da base a grandes obras"
+  },
+  {
+    "numero": "491",
+    "tema": "Maestro",
+    "refran": "El maestro siembra lo que florecerá en otros",
+    "significado": "Educar es un acto de esperanza"
+  },
+  {
+    "numero": "492",
+    "tema": "Trabajo",
+    "refran": "No hay trabajo pequeño si se hace con amor",
+    "significado": "Toda labor tiene dignidad"
+  },
+  {
+    "numero": "493",
+    "tema": "Vida",
+    "refran": "Vivir es elegir cada día con propósito",
+    "significado": "La intención da dirección"
+  },
+  {
+    "numero": "494",
+    "tema": "Salud",
+    "refran": "Quien cuida su mente, cuida su cuerpo",
+    "significado": "La salud integral empieza en lo mental"
+  },
+  {
+    "numero": "495",
+    "tema": "Esfuerzo",
+    "refran": "El esfuerzo silencioso construye grandes logros",
+    "significado": "No siempre se ve el sacrificio"
+  },
+  {
+    "numero": "496",
+    "tema": "Perseverancia",
+    "refran": "Quien insiste con fe, llega más lejos que el fuerte",
+    "significado": "La fe constante vence la fuerza bruta"
+  },
+  {
+    "numero": "497",
+    "tema": "Planificación",
+    "refran": "Pensar antes de actuar evita lamentar",
+    "significado": "El orden mental previene errores"
+  },
+  {
+    "numero": "498",
+    "tema": "Amor",
+    "refran": "El amor que se cuida, dura",
+    "significado": "El cuidado constante preserva el vínculo"
+  },
+  {
+    "numero": "499",
+    "tema": "Amistad",
+    "refran": "Los amigos son el abrigo del alma",
+    "significado": "La amistad da calor en momentos fríos"
+  },
+  {
+    "numero": "500",
+    "tema": "Familia",
+    "refran": "La familia es la primera escuela del corazón",
+    "significado": "Allí se aprende a amar"
+  },
+  {
+    "numero": "501",
+    "tema": "Vida",
+    "refran": "La vida es más bonita con una sonrisa",
+    "significado": "La alegría transforma la existencia"
+  },
+  {
+    "numero": "502",
+    "tema": "Salud",
+    "refran": "Reír es gratis y cura el alma",
+    "significado": "La risa es una medicina natural"
+  },
+  {
+    "numero": "503",
+    "tema": "Esfuerzo",
+    "refran": "El sudor de hoy es la alegría de mañana",
+    "significado": "El esfuerzo produce satisfacción"
+  },
+  {
+    "numero": "504",
+    "tema": "Perseverancia",
+    "refran": "El que canta no se rinde",
+    "significado": "La alegría ayuda a seguir"
+  },
+  {
+    "numero": "505",
+    "tema": "Planificación",
+    "refran": "Una agenda feliz es una vida tranquila",
+    "significado": "Organizarse da paz"
+  },
+  {
+    "numero": "506",
+    "tema": "Amor",
+    "refran": "El amor alegra más que mil fiestas",
+    "significado": "El afecto verdadero trae gozo"
+  },
+  {
+    "numero": "507",
+    "tema": "Amistad",
+    "refran": "Un amigo que ríe contigo, vale oro",
+    "significado": "Compartir alegría es parte de la amistad"
+  },
+  {
+    "numero": "508",
+    "tema": "Familia",
+    "refran": "Donde hay risa, hay familia",
+    "significado": "El buen humor fortalece el hogar"
+  },
+  {
+    "numero": "509",
+    "tema": "Dinero",
+    "refran": "El dinero va y viene, la risa queda",
+    "significado": "La alegría es más valiosa que la riqueza"
+  },
+  {
+    "numero": "510",
+    "tema": "Tiempo",
+    "refran": "El tiempo se disfruta mejor con una carcajada",
+    "significado": "La alegría hace más placentero el presente"
+  },
+  {
+    "numero": "511",
+    "tema": "Naturaleza",
+    "refran": "El sol brilla más cuando tú sonríes",
+    "significado": "Tu estado de ánimo conecta con el entorno"
+  },
+  {
+    "numero": "512",
+    "tema": "Conocimiento",
+    "refran": "Aprender con alegría se graba mejor",
+    "significado": "El entusiasmo facilita el aprendizaje"
+  },
+  {
+    "numero": "513",
+    "tema": "Moral",
+    "refran": "Haz el bien con alegría",
+    "significado": "La bondad también es un acto feliz"
+  },
+  {
+    "numero": "514",
+    "tema": "Suerte",
+    "refran": "La suerte sonríe a los alegres",
+    "significado": "La actitud positiva atrae oportunidades"
+  },
+  {
+    "numero": "515",
+    "tema": "Experiencia",
+    "refran": "Las cicatrices con risa son medallas",
+    "significado": "Tomar la vida con humor suaviza el pasado"
+  },
+  {
+    "numero": "516",
+    "tema": "Economía",
+    "refran": "Una buena actitud ahorra problemas",
+    "significado": "La alegría ayuda a resolver conflictos económicos"
+  },
+  {
+    "numero": "517",
+    "tema": "Clima",
+    "refran": "Después de la lluvia, sal a bailar",
+    "significado": "La actitud alegre supera el mal clima"
+  },
+  {
+    "numero": "518",
+    "tema": "Sabiduría",
+    "refran": "El sabio ríe primero y se preocupa después",
+    "significado": "La serenidad es signo de inteligencia"
+  },
+  {
+    "numero": "519",
+    "tema": "Destino",
+    "refran": "El destino baila con los que se atreven a sonreír",
+    "significado": "La valentía alegre atrae lo bueno"
+  },
+  {
+    "numero": "520",
+    "tema": "Ética",
+    "refran": "Haz lo correcto con alegría y serás ejemplo",
+    "significado": "La ética no debe ser amargada"
+  },
+  {
+    "numero": "521",
+    "tema": "Soldador",
+    "refran": "Chispa que ríe, chispa que une",
+    "significado": "Incluso en el taller se puede trabajar con alegría"
+  },
+  {
+    "numero": "522",
+    "tema": "Maestro",
+    "refran": "El maestro que enseña feliz, deja huella eterna",
+    "significado": "La alegría al enseñar inspira más"
+  },
+  {
+    "numero": "523",
+    "tema": "Trabajo",
+    "refran": "Trabaja cantando y el día pasa volando",
+    "significado": "La alegría hace el trabajo más liviano"
+  },
+  {
+    "numero": "524",
+    "tema": "Vida",
+    "refran": "Vive alegre y contagia vida",
+    "significado": "Tu felicidad inspira a otros"
+  },
+  {
+    "numero": "525",
+    "tema": "Salud",
+    "refran": "Alegría por dentro, salud por fuera",
+    "significado": "El ánimo influye en el cuerpo"
+  },
+  {
+    "numero": "526",
+    "tema": "Esfuerzo",
+    "refran": "Quien trabaja feliz, se cansa menos",
+    "significado": "El esfuerzo alegre pesa menos"
+  },
+  {
+    "numero": "527",
+    "tema": "Perseverancia",
+    "refran": "El camino alegre se anda mejor",
+    "significado": "La actitud alegre ayuda a persistir"
+  },
+  {
+    "numero": "528",
+    "tema": "Planificación",
+    "refran": "Organiza tu día con una sonrisa",
+    "significado": "La buena actitud mejora cualquier plan"
+  },
+  {
+    "numero": "529",
+    "tema": "Amor",
+    "refran": "El amor alegre dura más",
+    "significado": "El buen humor fortalece el afecto"
+  },
+  {
+    "numero": "530",
+    "tema": "Amistad",
+    "refran": "Ríe con tus amigos y el mundo será más suave",
+    "significado": "La amistad se alimenta de alegría"
+  },
+  {
+    "numero": "531",
+    "tema": "Familia",
+    "refran": "Una casa con risas es un hogar",
+    "significado": "La risa fortalece los vínculos familiares"
+  },
+  {
+    "numero": "532",
+    "tema": "Dinero",
+    "refran": "El mejor banco es una carcajada compartida",
+    "significado": "La felicidad no se compra"
+  },
+  {
+    "numero": "533",
+    "tema": "Tiempo",
+    "refran": "El tiempo se ríe del que no lo disfruta",
+    "significado": "Aprovecha cada momento con alegría"
+  },
+  {
+    "numero": "534",
+    "tema": "Naturaleza",
+    "refran": "Baila con el viento y canta con la lluvia",
+    "significado": "Disfrutar del entorno trae alegría"
+  },
+  {
+    "numero": "535",
+    "tema": "Conocimiento",
+    "refran": "Saber con alegría es doble saber",
+    "significado": "Aprender con entusiasmo rinde más"
+  },
+  {
+    "numero": "536",
+    "tema": "Moral",
+    "refran": "Ser justo y feliz es posible",
+    "significado": "La bondad también puede ser alegre"
+  },
+  {
+    "numero": "537",
+    "tema": "Suerte",
+    "refran": "La suerte abraza a los que ríen",
+    "significado": "La felicidad atrae cosas buenas"
+  },
+  {
+    "numero": "538",
+    "tema": "Experiencia",
+    "refran": "El que vive con humor, aprende con amor",
+    "significado": "Tomar con alegría la vida da grandes lecciones"
+  },
+  {
+    "numero": "539",
+    "tema": "Economía",
+    "refran": "La sonrisa es la moneda que siempre vale",
+    "significado": "La alegría tiene valor en todo lugar"
+  },
+  {
+    "numero": "540",
+    "tema": "Clima",
+    "refran": "El clima no cambia, pero tu ánimo sí",
+    "significado": "Tú decides si haces de un día gris, uno alegre"
+  },
+  {
+    "numero": "541",
+    "tema": "Sabiduría",
+    "refran": "La sabiduría alegre es contagiosa",
+    "significado": "El saber no debe ser serio para ser valioso"
+  },
+  {
+    "numero": "542",
+    "tema": "Destino",
+    "refran": "El destino baila con los que no temen al ridículo",
+    "significado": "La alegría vence el miedo"
+  },
+  {
+    "numero": "543",
+    "tema": "Ética",
+    "refran": "Ser honesto también alegra el alma",
+    "significado": "Hacer lo correcto te da felicidad"
+  },
+  {
+    "numero": "544",
+    "tema": "Soldador",
+    "refran": "Soldar con alegría une mejor",
+    "significado": "El ánimo mejora hasta el trabajo más técnico"
+  },
+  {
+    "numero": "545",
+    "tema": "Maestro",
+    "refran": "Un maestro feliz crea alumnos felices",
+    "significado": "La energía positiva se transmite"
+  },
+  {
+    "numero": "546",
+    "tema": "Trabajo",
+    "refran": "Con una sonrisa, cualquier trabajo brilla",
+    "significado": "La actitud positiva embellece el oficio"
+  },
+  {
+    "numero": "547",
+    "tema": "Vida",
+    "refran": "Vivir con alegría es vivir dos veces",
+    "significado": "La felicidad multiplica los momentos"
+  },
+  {
+    "numero": "548",
+    "tema": "Salud",
+    "refran": "El mejor suplemento es la risa",
+    "significado": "La alegría fortalece el cuerpo"
+  },
+  {
+    "numero": "549",
+    "tema": "Esfuerzo",
+    "refran": "El que ríe, sube la cuesta más ligero",
+    "significado": "La alegría reduce el peso del esfuerzo"
+  },
+  {
+    "numero": "550",
+    "tema": "Perseverancia",
+    "refran": "La sonrisa constante vence cualquier muro",
+    "significado": "La alegría también es fuerza"
+  },
+  {
+    "numero": "551",
+    "tema": "Vida",
+    "refran": "Camina firme, pero suave como el viento",
+    "significado": "La vida se vive con determinación y serenidad"
+  },
+  {
+    "numero": "552",
+    "tema": "Salud",
+    "refran": "El que no cuida su cuerpo, pierde su alma",
+    "significado": "La salud física afecta al bienestar espiritual"
+  },
+  {
+    "numero": "553",
+    "tema": "Esfuerzo",
+    "refran": "El cerro se sube con paciencia, no con rabia",
+    "significado": "El esfuerzo constante supera al impulso"
+  },
+  {
+    "numero": "554",
+    "tema": "Perseverancia",
+    "refran": "El agua callada rompe la piedra",
+    "significado": "La persistencia silenciosa logra resultados"
+  },
+  {
+    "numero": "555",
+    "tema": "Planificación",
+    "refran": "No plantes sin ver la luna",
+    "significado": "El momento adecuado es clave para el éxito"
+  },
+  {
+    "numero": "556",
+    "tema": "Amor",
+    "refran": "Amar no es atar, es caminar juntos",
+    "significado": "El amor verdadero respeta la libertad"
+  },
+  {
+    "numero": "557",
+    "tema": "Amistad",
+    "refran": "Amigo es el que comparte la sombra",
+    "significado": "El verdadero amigo está en los momentos difíciles"
+  },
+  {
+    "numero": "558",
+    "tema": "Familia",
+    "refran": "El fuego se cuida como a la familia",
+    "significado": "La familia necesita atención constante"
+  },
+  {
+    "numero": "559",
+    "tema": "Dinero",
+    "refran": "La llama bien cuidada da buena lana",
+    "significado": "Una inversión bien gestionada produce frutos"
+  },
+  {
+    "numero": "560",
+    "tema": "Tiempo",
+    "refran": "El tiempo no espera al que duerme",
+    "significado": "Hay que actuar sin demoras"
+  },
+  {
+    "numero": "561",
+    "tema": "Naturaleza",
+    "refran": "Quien no escucha al río, no entiende al cerro",
+    "significado": "La naturaleza habla a quien sabe observar"
+  },
+  {
+    "numero": "562",
+    "tema": "Conocimiento",
+    "refran": "El que sabe, no alardea",
+    "significado": "El verdadero conocimiento es humilde"
+  },
+  {
+    "numero": "563",
+    "tema": "Moral",
+    "refran": "No pises donde no quieras que te pisen",
+    "significado": "Respeta para ser respetado"
+  },
+  {
+    "numero": "564",
+    "tema": "Suerte",
+    "refran": "El que siembra en buena tierra, siempre recoge",
+    "significado": "La suerte favorece al que actúa con sabiduría"
+  },
+  {
+    "numero": "565",
+    "tema": "Experiencia",
+    "refran": "El abuelo calla, pero sabe",
+    "significado": "La experiencia se muestra más con hechos que con palabras"
+  },
+  {
+    "numero": "566",
+    "tema": "Economía",
+    "refran": "Gasta como pobre para vivir como sabio",
+    "significado": "La economía austera es señal de inteligencia"
+  },
+  {
+    "numero": "567",
+    "tema": "Clima",
+    "refran": "Después del granizo, crece mejor la papa",
+    "significado": "Las dificultades fortalecen"
+  },
+  {
+    "numero": "568",
+    "tema": "Sabiduría",
+    "refran": "El sabio escucha más que habla",
+    "significado": "Escuchar es parte esencial de aprender"
+  },
+  {
+    "numero": "569",
+    "tema": "Destino",
+    "refran": "No hay viento para quien no tiene vela",
+    "significado": "El destino depende de la preparación"
+  },
+  {
+    "numero": "570",
+    "tema": "Ética",
+    "refran": "El que roba a la comunidad, se roba a sí mismo",
+    "significado": "El mal acto colectivo daña al individuo"
+  },
+  {
+    "numero": "571",
+    "tema": "Soldador",
+    "refran": "Una unión firme sostiene la casa entera",
+    "significado": "Un buen trabajo en soldadura da estructura"
+  },
+  {
+    "numero": "572",
+    "tema": "Maestro",
+    "refran": "El maestro siembra sabiduría en tierra fértil",
+    "significado": "La enseñanza depende también del alumno"
+  },
+  {
+    "numero": "573",
+    "tema": "Trabajo",
+    "refran": "Con trabajo y coca, se sube cualquier cerro",
+    "significado": "La constancia y apoyo dan fuerza"
+  },
+  {
+    "numero": "574",
+    "tema": "Vida",
+    "refran": "No se vive para el maíz, se vive con él",
+    "significado": "La vida es más que solo sobrevivir"
+  },
+  {
+    "numero": "575",
+    "tema": "Salud",
+    "refran": "Sin hoja de coca, el cuerpo se duerme",
+    "significado": "Los remedios naturales tienen poder"
+  },
+  {
+    "numero": "576",
+    "tema": "Esfuerzo",
+    "refran": "El barro se convierte en casa con trabajo",
+    "significado": "El esfuerzo transforma lo simple en valioso"
+  },
+  {
+    "numero": "577",
+    "tema": "Perseverancia",
+    "refran": "El que camina lento, pero no para, llega",
+    "significado": "La perseverancia sin apuro es poderosa"
+  },
+  {
+    "numero": "578",
+    "tema": "Planificación",
+    "refran": "Mira el sol antes de arar",
+    "significado": "Hay que observar antes de actuar"
+  },
+  {
+    "numero": "579",
+    "tema": "Amor",
+    "refran": "Amor que no respeta, no florece",
+    "significado": "El respeto es base del amor"
+  },
+  {
+    "numero": "580",
+    "tema": "Amistad",
+    "refran": "El amigo no se compra, se encuentra en la lluvia",
+    "significado": "La amistad verdadera aparece en la dificultad"
+  },
+  {
+    "numero": "581",
+    "tema": "Familia",
+    "refran": "El que cuida su fogón, siempre tiene sopa",
+    "significado": "Cuidar a la familia asegura bienestar"
+  },
+  {
+    "numero": "582",
+    "tema": "Dinero",
+    "refran": "El dinero guardado en la tierra no alimenta",
+    "significado": "El dinero debe usarse con sabiduría"
+  },
+  {
+    "numero": "583",
+    "tema": "Tiempo",
+    "refran": "El tiempo no se atrapa con las manos",
+    "significado": "No se puede detener el paso del tiempo"
+  },
+  {
+    "numero": "584",
+    "tema": "Naturaleza",
+    "refran": "La tierra agradecida da doble",
+    "significado": "El cuidado del ambiente genera abundancia"
+  },
+  {
+    "numero": "585",
+    "tema": "Conocimiento",
+    "refran": "El que enseña y no aprende, se seca",
+    "significado": "Enseñar también es aprender"
+  },
+  {
+    "numero": "586",
+    "tema": "Moral",
+    "refran": "No escupas al cielo, te puede caer",
+    "significado": "Las malas acciones se devuelven"
+  },
+  {
+    "numero": "587",
+    "tema": "Suerte",
+    "refran": "El que toca la flauta con alegría, llama a la suerte",
+    "significado": "La buena actitud atrae oportunidades"
+  },
+  {
+    "numero": "588",
+    "tema": "Experiencia",
+    "refran": "La abuela no lee libros, pero sabe cocinar",
+    "significado": "La experiencia vale más que el conocimiento formal"
+  },
+  {
+    "numero": "589",
+    "tema": "Economía",
+    "refran": "El que guarda ají, nunca come sin sabor",
+    "significado": "El ahorro da sabor al futuro"
+  },
+  {
+    "numero": "590",
+    "tema": "Clima",
+    "refran": "El sol sale hasta después de la helada",
+    "significado": "Todo problema tiene un fin"
+  },
+  {
+    "numero": "591",
+    "tema": "Sabiduría",
+    "refran": "El sabio no se apura, pero tampoco espera",
+    "significado": "La sabiduría encuentra el momento justo"
+  },
+  {
+    "numero": "592",
+    "tema": "Destino",
+    "refran": "Tu paso marca el camino",
+    "significado": "Eres responsable de tu propio destino"
+  },
+  {
+    "numero": "593",
+    "tema": "Ética",
+    "refran": "No comas todo si otros no han probado",
+    "significado": "La equidad es parte de lo correcto"
+  },
+  {
+    "numero": "594",
+    "tema": "Soldador",
+    "refran": "La chispa no miente: si es firme, la unión es buena",
+    "significado": "Un buen trabajo se nota desde el primer paso"
+  },
+  {
+    "numero": "595",
+    "tema": "Maestro",
+    "refran": "El maestro que escucha, enseña mejor",
+    "significado": "Aprender de los alumnos mejora la enseñanza"
+  },
+  {
+    "numero": "596",
+    "tema": "Trabajo",
+    "refran": "Sin sudor no hay techo",
+    "significado": "El trabajo es esencial para vivir"
+  },
+  {
+    "numero": "597",
+    "tema": "Vida",
+    "refran": "La vida es camino, no destino",
+    "significado": "Disfruta el proceso, no solo el objetivo"
+  },
+  {
+    "numero": "598",
+    "tema": "Salud",
+    "refran": "El cuerpo sin descanso no rinde",
+    "significado": "Dormir y recuperarse es parte de la salud"
+  },
+  {
+    "numero": "599",
+    "tema": "Esfuerzo",
+    "refran": "La roca se parte con constancia, no con fuerza",
+    "significado": "El trabajo constante logra más que la intensidad"
+  },
+  {
+    "numero": "600",
+    "tema": "Perseverancia",
+    "refran": "El que vuelve al arado cada día, cosecha seguro",
+    "significado": "La rutina disciplinada trae fruto"
+  },
+  {
+    "numero": "601",
+    "tema": "Soldador",
+    "refran": "El buen soldador une más que metales: une historias",
+    "significado": "Su trabajo deja huella en grandes construcciones"
+  },
+  {
+    "numero": "602",
+    "tema": "Soldador",
+    "refran": "Donde hay una chispa, nace una creación",
+    "significado": "Cada inicio en la soldadura tiene propósito"
+  },
+  {
+    "numero": "603",
+    "tema": "Soldador",
+    "refran": "Un soldador sin paciencia, es como fuego sin control",
+    "significado": "La calma es clave para la precisión"
+  },
+  {
+    "numero": "604",
+    "tema": "Soldador",
+    "refran": "Soldador que escucha, mejora cada día",
+    "significado": "Aprender de otros hace crecer al profesional"
+  },
+  {
+    "numero": "605",
+    "tema": "Soldador",
+    "refran": "No hay unión fuerte sin limpieza previa",
+    "significado": "La preparación es base en la soldadura"
+  },
+  {
+    "numero": "606",
+    "tema": "Soldador",
+    "refran": "El maestro soldador enseña con la chispa del ejemplo",
+    "significado": "La enseñanza se da mejor con demostración"
+  },
+  {
+    "numero": "607",
+    "tema": "Soldador",
+    "refran": "Un cordón bien hecho vale más que mil palabras",
+    "significado": "El trabajo bien ejecutado habla por sí mismo"
+  },
+  {
+    "numero": "608",
+    "tema": "Soldador",
+    "refran": "El ruido del taller también canta saber",
+    "significado": "El sonido del trabajo refleja experiencia"
+  },
+  {
+    "numero": "609",
+    "tema": "Soldador",
+    "refran": "Sin máscara, no hay respeto al oficio",
+    "significado": "La protección es parte de la profesionalidad"
+  },
+  {
+    "numero": "610",
+    "tema": "Soldador",
+    "refran": "El buen pulso no se improvisa, se entrena",
+    "significado": "La técnica se adquiere con práctica"
+  },
+  {
+    "numero": "611",
+    "tema": "Soldador",
+    "refran": "Un taller limpio refleja mente ordenada",
+    "significado": "La organización refleja el profesionalismo"
+  },
+  {
+    "numero": "612",
+    "tema": "Soldador",
+    "refran": "Chispa firme, unión segura",
+    "significado": "La calidad depende de la estabilidad en el proceso"
+  },
+  {
+    "numero": "613",
+    "tema": "Soldador",
+    "refran": "Donde el electrodo baila bien, no hay grietas",
+    "significado": "La técnica evita fallos en la estructura"
+  },
+  {
+    "numero": "614",
+    "tema": "Soldador",
+    "refran": "Un buen soldador conoce su máquina como su sombra",
+    "significado": "El conocimiento técnico es esencial"
+  },
+  {
+    "numero": "615",
+    "tema": "Soldador",
+    "refran": "El fundidor no sólo moldea metal, también carácter",
+    "significado": "El trabajo forja disciplina y temple"
+  },
+  {
+    "numero": "616",
+    "tema": "Soldador",
+    "refran": "La práctica hace al arco perfecto",
+    "significado": "La habilidad se construye con repetición"
+  },
+  {
+    "numero": "617",
+    "tema": "Soldador",
+    "refran": "Un maestro soldador forma más que técnicos, forma futuro",
+    "significado": "Su influencia marca generaciones"
+  },
+  {
+    "numero": "618",
+    "tema": "Soldador",
+    "refran": "La soldadura no es fuerza, es precisión",
+    "significado": "El control supera al poder físico"
+  },
+  {
+    "numero": "619",
+    "tema": "Soldador",
+    "refran": "El mejor cordón es el que no se nota",
+    "significado": "Lo bien hecho se integra a la perfección"
+  },
+  {
+    "numero": "620",
+    "tema": "Soldador",
+    "refran": "El fundidor conoce la paciencia del metal",
+    "significado": "Sabe esperar el punto exacto para actuar"
+  },
+  {
+    "numero": "621",
+    "tema": "Soldador",
+    "refran": "Una herramienta bien cuidada vale por dos",
+    "significado": "El mantenimiento es parte del éxito"
+  },
+  {
+    "numero": "622",
+    "tema": "Soldador",
+    "refran": "El soldador con pasión brilla más que su chispa",
+    "significado": "La dedicación se nota en los resultados"
+  },
+  {
+    "numero": "623",
+    "tema": "Soldador",
+    "refran": "Sin medida, no hay precisión",
+    "significado": "Todo cálculo es clave en el oficio"
+  },
+  {
+    "numero": "624",
+    "tema": "Soldador",
+    "refran": "Cada gota de sudor une estructuras invisibles",
+    "significado": "El esfuerzo del soldador sostiene el mundo"
+  },
+  {
+    "numero": "625",
+    "tema": "Soldador",
+    "refran": "Aprender a soldar es aprender a unir lo roto",
+    "significado": "El oficio también repara el valor perdido"
+  },
+  {
+    "numero": "626",
+    "tema": "Soldador",
+    "refran": "El fuego enseña más que mil libros",
+    "significado": "La experiencia directa deja huella"
+  },
+  {
+    "numero": "627",
+    "tema": "Soldador",
+    "refran": "Cada chispa lleva la historia de un creador",
+    "significado": "El trabajo del soldador tiene valor cultural"
+  },
+  {
+    "numero": "628",
+    "tema": "Soldador",
+    "refran": "Donde el metal no vibra, la unión es verdadera",
+    "significado": "El control en la soldadura marca la calidad"
+  },
+  {
+    "numero": "629",
+    "tema": "Soldador",
+    "refran": "La fuerza del taller está en la mente del soldador",
+    "significado": "El conocimiento y criterio hacen la diferencia"
+  },
+  {
+    "numero": "630",
+    "tema": "Soldador",
+    "refran": "Un buen maestro suelda ideas antes que estructuras",
+    "significado": "La enseñanza técnica también transmite valores"
+  },
+  {
+    "numero": "631",
+    "tema": "Soldador",
+    "refran": "El acero y el alma se forjan con fuego",
+    "significado": "El trabajo técnico también moldea carácter"
+  },
+  {
+    "numero": "632",
+    "tema": "Soldador",
+    "refran": "El aprendiz que escucha, pronto dominará el arco",
+    "significado": "La humildad acelera el aprendizaje"
+  },
+  {
+    "numero": "633",
+    "tema": "Soldador",
+    "refran": "Un taller sin respeto es una chispa perdida",
+    "significado": "El ambiente profesional es parte del trabajo"
+  },
+  {
+    "numero": "634",
+    "tema": "Soldador",
+    "refran": "El soldador sabe que todo metal habla",
+    "significado": "Hay que conocer los materiales para dominarlos"
+  },
+  {
+    "numero": "635",
+    "tema": "Soldador",
+    "refran": "Más vale un cordón firme que mil promesas flojas",
+    "significado": "El resultado supera las palabras"
+  },
+  {
+    "numero": "636",
+    "tema": "Soldador",
+    "refran": "El que suelda con alma, une más que metal",
+    "significado": "La entrega al trabajo es parte de su excelencia"
+  },
+  {
+    "numero": "637",
+    "tema": "Soldador",
+    "refran": "Un casco puesto es respeto al oficio",
+    "significado": "Cuidarse demuestra profesionalismo"
+  },
+  {
+    "numero": "638",
+    "tema": "Soldador",
+    "refran": "Saber soldar es saber crear",
+    "significado": "El conocimiento técnico es también arte"
+  },
+  {
+    "numero": "639",
+    "tema": "Soldador",
+    "refran": "El soldador no improvisa, planifica con fuego",
+    "significado": "La estrategia es clave en el taller"
+  },
+  {
+    "numero": "640",
+    "tema": "Soldador",
+    "refran": "Cada línea soldada es un paso a la grandeza",
+    "significado": "El progreso se construye trabajo a trabajo"
+  },
+  {
+    "numero": "641",
+    "tema": "Soldador",
+    "refran": "Un taller alegre une más que el acero",
+    "significado": "El compañerismo fortalece el equipo"
+  },
+  {
+    "numero": "642",
+    "tema": "Soldador",
+    "refran": "No temas a la chispa, teme al descuido",
+    "significado": "El peligro está en la negligencia, no en el fuego"
+  },
+  {
+    "numero": "643",
+    "tema": "Soldador",
+    "refran": "El sonido del electrodo es música para el que ama soldar",
+    "significado": "La pasión se nota hasta en el ruido"
+  },
+  {
+    "numero": "644",
+    "tema": "Soldador",
+    "refran": "El que mide dos veces, suelda una",
+    "significado": "La precisión evita errores"
+  },
+  {
+    "numero": "645",
+    "tema": "Soldador",
+    "refran": "Un taller ordenado suelda sin sobresaltos",
+    "significado": "El orden mejora la seguridad y eficiencia"
+  },
+  {
+    "numero": "646",
+    "tema": "Soldador",
+    "refran": "El que enseña soldadura, transmite poder invisible",
+    "significado": "El conocimiento técnico es una forma de poder"
+  },
+  {
+    "numero": "647",
+    "tema": "Soldador",
+    "refran": "El mejor soldador no deja huella, deja fortaleza",
+    "significado": "Su trabajo es sólido aunque invisible"
+  },
+  {
+    "numero": "648",
+    "tema": "Soldador",
+    "refran": "Cada chispa es un paso al futuro",
+    "significado": "La soldadura construye progreso"
+  },
+  {
+    "numero": "649",
+    "tema": "Soldador",
+    "refran": "El soldador no sólo une metales, también sueños",
+    "significado": "Su labor tiene impacto más allá del taller"
+  },
+  {
+    "numero": "650",
+    "tema": "Soldador",
+    "refran": "Aprender a soldar es aprender a transformar",
+    "significado": "El oficio da forma a lo imposible"
+  },
+  {
+    "numero": "651",
+    "tema": "Vida",
+    "refran": "La vida no siempre es justa, pero siempre enseña",
+    "significado": "Cada experiencia deja una lección"
+  },
+  {
+    "numero": "652",
+    "tema": "Trabajo",
+    "refran": "No esperes el trabajo perfecto, hazlo perfecto tú",
+    "significado": "La actitud mejora cualquier labor"
+  },
+  {
+    "numero": "653",
+    "tema": "Salud",
+    "refran": "Lo que calla tu mente, lo grita tu cuerpo",
+    "significado": "Las emociones influyen en la salud física"
+  },
+  {
+    "numero": "654",
+    "tema": "Esfuerzo",
+    "refran": "El que nunca se moja, nunca aprende a nadar",
+    "significado": "Solo enfrentando retos se progresa"
+  },
+  {
+    "numero": "655",
+    "tema": "Perseverancia",
+    "refran": "El que insiste hoy, avanza mañana",
+    "significado": "La constancia trae resultados"
+  },
+  {
+    "numero": "656",
+    "tema": "Planificación",
+    "refran": "La prisa es enemiga de la precisión",
+    "significado": "Actuar sin plan lleva a errores"
+  },
+  {
+    "numero": "657",
+    "tema": "Amor",
+    "refran": "El amor no se exige, se ofrece",
+    "significado": "El afecto se entrega libremente"
+  },
+  {
+    "numero": "658",
+    "tema": "Amistad",
+    "refran": "Un amigo de verdad no siempre está, pero nunca falta",
+    "significado": "La presencia se mide en calidad"
+  },
+  {
+    "numero": "659",
+    "tema": "Familia",
+    "refran": "La familia no es perfecta, pero es tu raíz",
+    "significado": "Acepta y cuida tu origen"
+  },
+  {
+    "numero": "660",
+    "tema": "Dinero",
+    "refran": "El dinero hace cosas, pero no hace personas",
+    "significado": "La riqueza no forma el carácter"
+  },
+  {
+    "numero": "661",
+    "tema": "Tiempo",
+    "refran": "El tiempo se gasta igual, lo uses bien o mal",
+    "significado": "Aprovecharlo es una elección"
+  },
+  {
+    "numero": "662",
+    "tema": "Naturaleza",
+    "refran": "Quien maltrata al río, luego llora sequía",
+    "significado": "El daño al ambiente se paga"
+  },
+  {
+    "numero": "663",
+    "tema": "Conocimiento",
+    "refran": "Aprender no es repetir, es entender",
+    "significado": "El conocimiento requiere reflexión"
+  },
+  {
+    "numero": "664",
+    "tema": "Moral",
+    "refran": "La moral no es ley, es conciencia",
+    "significado": "Va más allá de lo legal"
+  },
+  {
+    "numero": "665",
+    "tema": "Suerte",
+    "refran": "No confíes tu vida a la suerte, confíala al esfuerzo",
+    "significado": "Trabajar trae mejores resultados que esperar"
+  },
+  {
+    "numero": "666",
+    "tema": "Experiencia",
+    "refran": "La experiencia es el maestro que cobra caro",
+    "significado": "Se aprende a través de errores"
+  },
+  {
+    "numero": "667",
+    "tema": "Economía",
+    "refran": "Si no sabes ahorrar, sabrás pedir",
+    "significado": "El manejo del dinero evita dependencia"
+  },
+  {
+    "numero": "668",
+    "tema": "Clima",
+    "refran": "No hay clima perfecto, solo buena actitud",
+    "significado": "Lo externo se sobrelleva con ánimo"
+  },
+  {
+    "numero": "669",
+    "tema": "Sabiduría",
+    "refran": "El sabio no se apura, pero tampoco se duerme",
+    "significado": "Sabe cuándo actuar"
+  },
+  {
+    "numero": "670",
+    "tema": "Destino",
+    "refran": "Si no decides, alguien lo hará por ti",
+    "significado": "Eres responsable de tu vida"
+  },
+  {
+    "numero": "671",
+    "tema": "Ética",
+    "refran": "La ética no cambia por comodidad",
+    "significado": "Debes actuar bien incluso cuando no conviene"
+  },
+  {
+    "numero": "672",
+    "tema": "Soldador",
+    "refran": "Donde hay soldador, hay estructura",
+    "significado": "El soldador es esencial para construir"
+  },
+  {
+    "numero": "673",
+    "tema": "Maestro",
+    "refran": "Un maestro enseña más con su conducta que con sus palabras",
+    "significado": "El ejemplo forma más que el discurso"
+  },
+  {
+    "numero": "674",
+    "tema": "Vida",
+    "refran": "No puedes controlar la vida, pero sí tu reacción",
+    "significado": "La actitud es tu mejor herramienta"
+  },
+  {
+    "numero": "675",
+    "tema": "Trabajo",
+    "refran": "El que trabaja solo por dinero, trabaja a medias",
+    "significado": "La pasión completa el esfuerzo"
+  },
+  {
+    "numero": "676",
+    "tema": "Salud",
+    "refran": "Una mente en paz es medicina para el cuerpo",
+    "significado": "La tranquilidad emocional mejora la salud"
+  },
+  {
+    "numero": "677",
+    "tema": "Esfuerzo",
+    "refran": "No hay recompensa sin transpiración",
+    "significado": "El sacrificio es el precio del logro"
+  },
+  {
+    "numero": "678",
+    "tema": "Perseverancia",
+    "refran": "No pares por cansancio, para por orgullo",
+    "significado": "Terminar bien da satisfacción"
+  },
+  {
+    "numero": "679",
+    "tema": "Planificación",
+    "refran": "Planear no garantiza el éxito, pero evita el desastre",
+    "significado": "Anticiparse reduce errores"
+  },
+  {
+    "numero": "680",
+    "tema": "Amor",
+    "refran": "El amor es elección diaria, no momento ocasional",
+    "significado": "Se cultiva todos los días"
+  },
+  {
+    "numero": "681",
+    "tema": "Amistad",
+    "refran": "Una risa compartida vale más que cien mensajes",
+    "significado": "El afecto se muestra mejor en persona"
+  },
+  {
+    "numero": "682",
+    "tema": "Familia",
+    "refran": "No hay nido sin ramas fuertes",
+    "significado": "Una familia sólida requiere apoyo mutuo"
+  },
+  {
+    "numero": "683",
+    "tema": "Dinero",
+    "refran": "El dinero sin control crea esclavos",
+    "significado": "La libertad requiere educación financiera"
+  },
+  {
+    "numero": "684",
+    "tema": "Tiempo",
+    "refran": "Quien espera que todo sea perfecto, nunca empieza",
+    "significado": "Aprovecha el presente"
+  },
+  {
+    "numero": "685",
+    "tema": "Naturaleza",
+    "refran": "Respeta la raíz si quieres fruto",
+    "significado": "Cuidar el entorno trae beneficio"
+  },
+  {
+    "numero": "686",
+    "tema": "Conocimiento",
+    "refran": "Saber sin compartir es tener sin usar",
+    "significado": "El conocimiento se valora cuando se transmite"
+  },
+  {
+    "numero": "687",
+    "tema": "Moral",
+    "refran": "No todo lo legal es justo",
+    "significado": "La ética va más allá de la ley"
+  },
+  {
+    "numero": "688",
+    "tema": "Suerte",
+    "refran": "La suerte no reemplaza al hábito",
+    "significado": "Las rutinas generan resultados, no el azar"
+  },
+  {
+    "numero": "689",
+    "tema": "Experiencia",
+    "refran": "Cada cicatriz tiene su cuento",
+    "significado": "El pasado deja huella y aprendizaje"
+  },
+  {
+    "numero": "690",
+    "tema": "Economía",
+    "refran": "Gastar lo que no tienes, es hipotecar tu futuro",
+    "significado": "La deuda compromete tu libertad"
+  },
+  {
+    "numero": "691",
+    "tema": "Clima",
+    "refran": "No puedes cambiar el clima, pero sí tu paraguas",
+    "significado": "Adáptate a lo inevitable"
+  },
+  {
+    "numero": "692",
+    "tema": "Sabiduría",
+    "refran": "El sabio escucha incluso lo que no le gusta",
+    "significado": "Aprender incluye aceptar verdades duras"
+  },
+  {
+    "numero": "693",
+    "tema": "Destino",
+    "refran": "Tu destino es la suma de tus hábitos",
+    "significado": "Lo que haces cada día define tu vida"
+  },
+  {
+    "numero": "694",
+    "tema": "Ética",
+    "refran": "No todo vale para ganar",
+    "significado": "Hay límites que no deben cruzarse"
+  },
+  {
+    "numero": "695",
+    "tema": "Soldador",
+    "refran": "El taller enseña lo que los libros no cuentan",
+    "significado": "La práctica diaria da conocimiento real"
+  },
+  {
+    "numero": "696",
+    "tema": "Maestro",
+    "refran": "El mejor maestro es el que aprende con sus alumnos",
+    "significado": "La enseñanza es un camino compartido"
+  },
+  {
+    "numero": "697",
+    "tema": "Vida",
+    "refran": "La vida no se entiende, se vive",
+    "significado": "Hay que fluir con lo que llega"
+  },
+  {
+    "numero": "698",
+    "tema": "Trabajo",
+    "refran": "Quien no honra su trabajo, pierde su dignidad",
+    "significado": "El respeto a lo que haces da valor"
+  },
+  {
+    "numero": "699",
+    "tema": "Salud",
+    "refran": "Cuidarte no es lujo, es deber",
+    "significado": "La prevención es parte de la vida consciente"
+  },
+  {
+    "numero": "700",
+    "tema": "Esfuerzo",
+    "refran": "Donde otros descansan, el persistente avanza",
+    "significado": "El esfuerzo extra marca la diferencia"
+  },
+  {
+    "numero": "701",
+    "tema": "Vida",
+    "refran": "Nadie nace sabiendo vivir, se aprende cayendo",
+    "significado": "Las caídas son parte de la experiencia de vida"
+  },
+  {
+    "numero": "702",
+    "tema": "Trabajo",
+    "refran": "Sin oficio, hasta el pan se vuelve caro",
+    "significado": "Tener un trabajo es clave para vivir con dignidad"
+  },
+  {
+    "numero": "703",
+    "tema": "Salud",
+    "refran": "El que no se escucha, se enferma",
+    "significado": "Ignorar señales del cuerpo trae consecuencias"
+  },
+  {
+    "numero": "704",
+    "tema": "Esfuerzo",
+    "refran": "Las metas no llegan en taxi",
+    "significado": "Hay que moverse y esforzarse para lograrlas"
+  },
+  {
+    "numero": "705",
+    "tema": "Perseverancia",
+    "refran": "El que sigue, aunque lento, llega antes que el que duda",
+    "significado": "La constancia es más efectiva que la indecisión"
+  },
+  {
+    "numero": "706",
+    "tema": "Planificación",
+    "refran": "El que siembra sin mirar el cielo, pierde la semilla",
+    "significado": "Planificar evita pérdidas"
+  },
+  {
+    "numero": "707",
+    "tema": "Amor",
+    "refran": "El amor se alimenta de actos, no de discursos",
+    "significado": "Demostrar vale más que prometer"
+  },
+  {
+    "numero": "708",
+    "tema": "Amistad",
+    "refran": "El amigo que escucha sin juzgar, es medicina del alma",
+    "significado": "La comprensión vale más que los consejos"
+  },
+  {
+    "numero": "709",
+    "tema": "Familia",
+    "refran": "La familia se elige todos los días con amor",
+    "significado": "El compromiso familiar se renueva a diario"
+  },
+  {
+    "numero": "710",
+    "tema": "Dinero",
+    "refran": "Quien malgasta en fiesta, llora en invierno",
+    "significado": "El gasto sin medida trae problemas futuros"
+  },
+  {
+    "numero": "711",
+    "tema": "Tiempo",
+    "refran": "El tiempo no se detiene por tus excusas",
+    "significado": "Aprovecharlo depende de ti"
+  },
+  {
+    "numero": "712",
+    "tema": "Naturaleza",
+    "refran": "El árbol que cuidas hoy, te da sombra mañana",
+    "significado": "Proteger la naturaleza tiene recompensa"
+  },
+  {
+    "numero": "713",
+    "tema": "Conocimiento",
+    "refran": "Saber sin practicar es como tener agua sin vaso",
+    "significado": "El conocimiento debe usarse"
+  },
+  {
+    "numero": "714",
+    "tema": "Moral",
+    "refran": "Tu valor se mide en tus silencios y en tus actos",
+    "significado": "La ética se manifiesta más en lo que haces que en lo que dices"
+  },
+  {
+    "numero": "715",
+    "tema": "Suerte",
+    "refran": "La suerte es hermana de la oportunidad y prima del trabajo",
+    "significado": "Está vinculada al esfuerzo"
+  },
+  {
+    "numero": "716",
+    "tema": "Experiencia",
+    "refran": "Lo vivido no se enseña, se transmite",
+    "significado": "La experiencia tiene un valor único"
+  },
+  {
+    "numero": "717",
+    "tema": "Economía",
+    "refran": "Gasta con juicio y dormirás tranquilo",
+    "significado": "El control financiero trae paz"
+  },
+  {
+    "numero": "718",
+    "tema": "Clima",
+    "refran": "Aunque sople el viento, hay que seguir sembrando",
+    "significado": "No detenerse ante obstáculos"
+  },
+  {
+    "numero": "719",
+    "tema": "Sabiduría",
+    "refran": "El sabio no interrumpe, espera y aprende",
+    "significado": "La sabiduría también es paciencia"
+  },
+  {
+    "numero": "720",
+    "tema": "Destino",
+    "refran": "No culpes al destino por lo que tú decidiste",
+    "significado": "Tus actos forman tu camino"
+  },
+  {
+    "numero": "721",
+    "tema": "Ética",
+    "refran": "No te justifiques, haz lo correcto",
+    "significado": "La ética no necesita excusas"
+  },
+  {
+    "numero": "722",
+    "tema": "Soldador",
+    "refran": "El buen soldador no deja huecos ni en el metal ni en el alma",
+    "significado": "Hace su trabajo con precisión y compromiso"
+  },
+  {
+    "numero": "723",
+    "tema": "Maestro",
+    "refran": "El maestro verdadero te enseña a no necesitarlo",
+    "significado": "Educar es dar autonomía"
+  },
+  {
+    "numero": "724",
+    "tema": "Vida",
+    "refran": "Vive sin pretender, ama sin depender",
+    "significado": "La autenticidad da plenitud"
+  },
+  {
+    "numero": "725",
+    "tema": "Trabajo",
+    "refran": "El que trabaja en lo que ama, nunca se queja del lunes",
+    "significado": "La vocación mejora el esfuerzo"
+  },
+  {
+    "numero": "726",
+    "tema": "Salud",
+    "refran": "Tu cuerpo habla lo que tu boca calla",
+    "significado": "Las emociones reprimidas se reflejan en la salud"
+  },
+  {
+    "numero": "727",
+    "tema": "Esfuerzo",
+    "refran": "El que levanta peso, también levanta su espíritu",
+    "significado": "El sacrificio fortalece"
+  },
+  {
+    "numero": "728",
+    "tema": "Perseverancia",
+    "refran": "Donde muchos se rinden, uno triunfa",
+    "significado": "La persistencia abre caminos"
+  },
+  {
+    "numero": "729",
+    "tema": "Planificación",
+    "refran": "Cada hora que inviertes planeando, te ahorra días",
+    "significado": "La planificación reduce errores"
+  },
+  {
+    "numero": "730",
+    "tema": "Amor",
+    "refran": "El amor que no te deja crecer, no es amor",
+    "significado": "Debe fomentar el desarrollo personal"
+  },
+  {
+    "numero": "731",
+    "tema": "Amistad",
+    "refran": "No es amigo quien te ríe todo, sino quien te enfrenta con verdad",
+    "significado": "La honestidad construye amistad"
+  },
+  {
+    "numero": "732",
+    "tema": "Familia",
+    "refran": "El respeto une más que la sangre",
+    "significado": "La familia también se construye con valores"
+  },
+  {
+    "numero": "733",
+    "tema": "Dinero",
+    "refran": "Mucho dinero sin propósito es un peso",
+    "significado": "La riqueza necesita dirección"
+  },
+  {
+    "numero": "734",
+    "tema": "Tiempo",
+    "refran": "El reloj no perdona a quien se distrae",
+    "significado": "Hay que enfocarse en lo importante"
+  },
+  {
+    "numero": "735",
+    "tema": "Naturaleza",
+    "refran": "Quien tala hoy, no cosecha mañana",
+    "significado": "Destruir el medio ambiente es perder el futuro"
+  },
+  {
+    "numero": "736",
+    "tema": "Conocimiento",
+    "refran": "Cuanto más sabes, más sabes que ignoras",
+    "significado": "El conocimiento revela la propia ignorancia"
+  },
+  {
+    "numero": "737",
+    "tema": "Moral",
+    "refran": "La moral no es moda, es convicción",
+    "significado": "Actuar bien no depende del momento"
+  },
+  {
+    "numero": "738",
+    "tema": "Suerte",
+    "refran": "La suerte no avisa, hay que estar listo",
+    "significado": "La preparación es clave"
+  },
+  {
+    "numero": "739",
+    "tema": "Experiencia",
+    "refran": "Solo el que ha llorado sabe cómo consolar",
+    "significado": "La vivencia real enseña empatía"
+  },
+  {
+    "numero": "740",
+    "tema": "Economía",
+    "refran": "Quien compra por impulso, vende por necesidad",
+    "significado": "El mal gasto lleva a la urgencia"
+  },
+  {
+    "numero": "741",
+    "tema": "Clima",
+    "refran": "El clima cambia, tu actitud decide el día",
+    "significado": "No puedes controlar el entorno, pero sí tu ánimo"
+  },
+  {
+    "numero": "742",
+    "tema": "Sabiduría",
+    "refran": "Escuchar vale más que hablar",
+    "significado": "La sabiduría se adquiere observando"
+  },
+  {
+    "numero": "743",
+    "tema": "Destino",
+    "refran": "Si caminas sin rumbo, no te quejes del destino",
+    "significado": "Es tu responsabilidad elegir el camino"
+  },
+  {
+    "numero": "744",
+    "tema": "Ética",
+    "refran": "Lo correcto no necesita testigos",
+    "significado": "La ética se practica siempre"
+  },
+  {
+    "numero": "745",
+    "tema": "Soldador",
+    "refran": "Soldar es unir lo que la fuerza no puede",
+    "significado": "La precisión y el conocimiento hacen el trabajo"
+  },
+  {
+    "numero": "746",
+    "tema": "Maestro",
+    "refran": "Un buen maestro deja la voz en el corazón del alumno",
+    "significado": "El aprendizaje perdura"
+  },
+  {
+    "numero": "747",
+    "tema": "Vida",
+    "refran": "Vivir es correr riesgos, no evitarlos",
+    "significado": "La vida exige valentía"
+  },
+  {
+    "numero": "748",
+    "tema": "Trabajo",
+    "refran": "Quien siembra en su oficio, cosecha dignidad",
+    "significado": "Trabajar con esfuerzo genera respeto"
+  },
+  {
+    "numero": "749",
+    "tema": "Salud",
+    "refran": "La salud empieza cuando dejas de ignorarte",
+    "significado": "El bienestar requiere atención"
+  },
+  {
+    "numero": "750",
+    "tema": "Esfuerzo",
+    "refran": "El que escala montañas sabe que el dolor es parte del viaje",
+    "significado": "El sacrificio es inherente al éxito"
+  },
+  {
+    "numero": "751",
+    "tema": "Vida",
+    "refran": "No todo lo que brilla alumbra",
+    "significado": "La apariencia engaña, busca lo real"
+  },
+  {
+    "numero": "752",
+    "tema": "Trabajo",
+    "refran": "Quien no siembra esfuerzo, no cosecha progreso",
+    "significado": "El trabajo es la base del crecimiento"
+  },
+  {
+    "numero": "753",
+    "tema": "Salud",
+    "refran": "El cuerpo refleja lo que el alma calla",
+    "significado": "Las emociones afectan la salud"
+  },
+  {
+    "numero": "754",
+    "tema": "Esfuerzo",
+    "refran": "Sin barro no hay flor",
+    "significado": "Los logros surgen de la dificultad"
+  },
+  {
+    "numero": "755",
+    "tema": "Perseverancia",
+    "refran": "El que tropieza y sigue, gana",
+    "significado": "Caerse no impide avanzar si te levantas"
+  },
+  {
+    "numero": "756",
+    "tema": "Planificación",
+    "refran": "Quien no planifica, planea fallar",
+    "significado": "No prever es preparar el error"
+  },
+  {
+    "numero": "757",
+    "tema": "Amor",
+    "refran": "Donde hay respeto, florece el amor",
+    "significado": "El amor se construye con dignidad"
+  },
+  {
+    "numero": "758",
+    "tema": "Amistad",
+    "refran": "Amistad no es cantidad, es calidad",
+    "significado": "Un verdadero amigo vale por muchos"
+  },
+  {
+    "numero": "759",
+    "tema": "Familia",
+    "refran": "Donde hay unión familiar, hay fortaleza",
+    "significado": "El hogar unido supera cualquier crisis"
+  },
+  {
+    "numero": "760",
+    "tema": "Dinero",
+    "refran": "Quien no ahorra centavos, pierde billetes",
+    "significado": "El descuido en lo pequeño trae pérdidas mayores"
+  },
+  {
+    "numero": "761",
+    "tema": "Tiempo",
+    "refran": "El tiempo perdido no paga renta",
+    "significado": "No se recupera lo malgastado"
+  },
+  {
+    "numero": "762",
+    "tema": "Naturaleza",
+    "refran": "Cuida el bosque si quieres respirar",
+    "significado": "La naturaleza es esencial para la vida"
+  },
+  {
+    "numero": "763",
+    "tema": "Conocimiento",
+    "refran": "Un libro abierto es una puerta al mundo",
+    "significado": "El saber amplía horizontes"
+  },
+  {
+    "numero": "764",
+    "tema": "Moral",
+    "refran": "Haz el bien aunque no te vean",
+    "significado": "La moral se practica en la intimidad"
+  },
+  {
+    "numero": "765",
+    "tema": "Suerte",
+    "refran": "La suerte se encuentra trabajando",
+    "significado": "El azar premia a quien actúa"
+  },
+  {
+    "numero": "766",
+    "tema": "Experiencia",
+    "refran": "El que vive, aprende; el que escucha, entiende",
+    "significado": "La experiencia y la atención enseñan"
+  },
+  {
+    "numero": "767",
+    "tema": "Economía",
+    "refran": "Gasta con cabeza, no con emoción",
+    "significado": "Las finanzas se manejan con lógica"
+  },
+  {
+    "numero": "768",
+    "tema": "Clima",
+    "refran": "Hoy llueve, mañana florece",
+    "significado": "Todo cambio trae una oportunidad"
+  },
+  {
+    "numero": "769",
+    "tema": "Sabiduría",
+    "refran": "Habla menos, piensa más",
+    "significado": "La sabiduría nace del silencio"
+  },
+  {
+    "numero": "770",
+    "tema": "Destino",
+    "refran": "Tu futuro empieza en lo que haces hoy",
+    "significado": "Tus acciones definen tu camino"
+  },
+  {
+    "numero": "771",
+    "tema": "Ética",
+    "refran": "Ser honesto es mejor que ser rápido",
+    "significado": "La ética supera la eficiencia"
+  },
+  {
+    "numero": "772",
+    "tema": "Soldador",
+    "refran": "Un buen cordón es el sello del maestro",
+    "significado": "La calidad del trabajo revela al experto"
+  },
+  {
+    "numero": "773",
+    "tema": "Maestro",
+    "refran": "El maestro verdadero no enseña respuestas, enseña a preguntar",
+    "significado": "Educar es desarrollar el pensamiento"
+  },
+  {
+    "numero": "774",
+    "tema": "Vida",
+    "refran": "La vida es corta, pero ancha",
+    "significado": "Hay mucho por experimentar"
+  },
+  {
+    "numero": "775",
+    "tema": "Trabajo",
+    "refran": "Trabaja con orgullo, no con queja",
+    "significado": "La actitud dignifica el oficio"
+  },
+  {
+    "numero": "776",
+    "tema": "Salud",
+    "refran": "Sin salud, el oro es barro",
+    "significado": "Nada vale si estás enfermo"
+  },
+  {
+    "numero": "777",
+    "tema": "Esfuerzo",
+    "refran": "Lo difícil se disfruta más al lograrlo",
+    "significado": "El esfuerzo da sabor a la victoria"
+  },
+  {
+    "numero": "778",
+    "tema": "Perseverancia",
+    "refran": "Camina lento, pero no retrocedas",
+    "significado": "Ir despacio está bien si no te detienes"
+  },
+  {
+    "numero": "779",
+    "tema": "Planificación",
+    "refran": "El orden hoy evita el caos mañana",
+    "significado": "Planificar ahorra problemas futuros"
+  },
+  {
+    "numero": "780",
+    "tema": "Amor",
+    "refran": "Amar es acompañar, no invadir",
+    "significado": "El respeto es parte del afecto"
+  },
+  {
+    "numero": "781",
+    "tema": "Amistad",
+    "refran": "El mejor amigo es el que te dice la verdad en privado",
+    "significado": "La honestidad fortalece la amistad"
+  },
+  {
+    "numero": "782",
+    "tema": "Familia",
+    "refran": "La familia no se abandona, se apoya",
+    "significado": "Es el vínculo que se protege"
+  },
+  {
+    "numero": "783",
+    "tema": "Dinero",
+    "refran": "El dinero no compra tiempo, pero lo puede perder",
+    "significado": "El enfoque financiero influye en la vida"
+  },
+  {
+    "numero": "784",
+    "tema": "Tiempo",
+    "refran": "Pierde minutos, no años",
+    "significado": "Aprovecha el tiempo desde lo pequeño"
+  },
+  {
+    "numero": "785",
+    "tema": "Naturaleza",
+    "refran": "La tierra da si tú también das",
+    "significado": "La reciprocidad es ley de la naturaleza"
+  },
+  {
+    "numero": "786",
+    "tema": "Conocimiento",
+    "refran": "Aprender te lleva donde el cuerpo no puede",
+    "significado": "El saber abre caminos mentales"
+  },
+  {
+    "numero": "787",
+    "tema": "Moral",
+    "refran": "La moral fuerte no necesita leyes",
+    "significado": "Actuar con conciencia es suficiente"
+  },
+  {
+    "numero": "788",
+    "tema": "Suerte",
+    "refran": "La suerte es una puerta que se abre con trabajo",
+    "significado": "El azar favorece al que actúa"
+  },
+  {
+    "numero": "789",
+    "tema": "Experiencia",
+    "refran": "El error enseña más que el consejo",
+    "significado": "Aprender haciendo deja huella"
+  },
+  {
+    "numero": "790",
+    "tema": "Economía",
+    "refran": "Gasta como pobre, invierte como sabio",
+    "significado": "La prudencia da libertad financiera"
+  },
+  {
+    "numero": "791",
+    "tema": "Clima",
+    "refran": "El clima cambia, tú también puedes",
+    "significado": "Adaptarse es sobrevivir"
+  },
+  {
+    "numero": "792",
+    "tema": "Sabiduría",
+    "refran": "Saber callar también es saber",
+    "significado": "No siempre hay que hablar"
+  },
+  {
+    "numero": "793",
+    "tema": "Destino",
+    "refran": "El destino es la suma de tus decisiones pequeñas",
+    "significado": "Todo acto influye en el futuro"
+  },
+  {
+    "numero": "794",
+    "tema": "Ética",
+    "refran": "No vendas tu conciencia por un puesto",
+    "significado": "El valor personal es más importante"
+  },
+  {
+    "numero": "795",
+    "tema": "Soldador",
+    "refran": "El taller enseña lo que el aula no puede",
+    "significado": "La práctica supera la teoría"
+  },
+  {
+    "numero": "796",
+    "tema": "Maestro",
+    "refran": "Un buen maestro siembra en tierra fértil y también en la dura",
+    "significado": "Intenta enseñar a todos por igual"
+  },
+  {
+    "numero": "797",
+    "tema": "Vida",
+    "refran": "La vida es espejo: da lo que recibe",
+    "significado": "Actúa como quieres que te traten"
+  },
+  {
+    "numero": "798",
+    "tema": "Trabajo",
+    "refran": "Quien respeta su trabajo, se respeta a sí mismo",
+    "significado": "El compromiso refleja autoestima"
+  },
+  {
+    "numero": "799",
+    "tema": "Salud",
+    "refran": "Si cuidas tu cuerpo, él te cuida a ti",
+    "significado": "La salud es una inversión de ida y vuelta"
+  },
+  {
+    "numero": "800",
+    "tema": "Esfuerzo",
+    "refran": "El que más lucha, más celebra",
+    "significado": "El esfuerzo da valor a la recompensa"
+  },
+  {
+    "numero": "801",
+    "tema": "Vida",
+    "refran": "No se vive para impresionar, sino para aprender",
+    "significado": "La vida se trata de crecimiento, no de apariencias"
+  },
+  {
+    "numero": "802",
+    "tema": "Trabajo",
+    "refran": "El trabajo con propósito pesa menos",
+    "significado": "El sentido hace más ligero el esfuerzo"
+  },
+  {
+    "numero": "803",
+    "tema": "Salud",
+    "refran": "El cuerpo no miente: escúchalo",
+    "significado": "Las señales físicas reflejan nuestro estado interior"
+  },
+  {
+    "numero": "804",
+    "tema": "Esfuerzo",
+    "refran": "Cada paso cansado acerca a la cima",
+    "significado": "La constancia lleva al logro"
+  },
+  {
+    "numero": "805",
+    "tema": "Perseverancia",
+    "refran": "El que insiste rompe hasta la piedra",
+    "significado": "La perseverancia vence cualquier obstáculo"
+  },
+  {
+    "numero": "806",
+    "tema": "Planificación",
+    "refran": "Sin brújula, el mejor navegante se pierde",
+    "significado": "La organización orienta cualquier acción"
+  },
+  {
+    "numero": "807",
+    "tema": "Amor",
+    "refran": "El amor empieza cuando termina el ego",
+    "significado": "Amar requiere humildad"
+  },
+  {
+    "numero": "808",
+    "tema": "Amistad",
+    "refran": "Amigo no es quien te sigue, sino quien te espera",
+    "significado": "La paciencia define la amistad verdadera"
+  },
+  {
+    "numero": "809",
+    "tema": "Familia",
+    "refran": "La familia no se impone, se cultiva",
+    "significado": "Se construye con tiempo y afecto"
+  },
+  {
+    "numero": "810",
+    "tema": "Dinero",
+    "refran": "La abundancia se nota en la tranquilidad, no en lo que muestras",
+    "significado": "La riqueza es paz, no ostentación"
+  },
+  {
+    "numero": "811",
+    "tema": "Tiempo",
+    "refran": "Pierdes hoy y el mañana pierde forma",
+    "significado": "Cada día cuenta para el futuro"
+  },
+  {
+    "numero": "812",
+    "tema": "Naturaleza",
+    "refran": "La tierra devuelve lo que siembras con intención",
+    "significado": "La naturaleza responde al trato recibido"
+  },
+  {
+    "numero": "813",
+    "tema": "Conocimiento",
+    "refran": "Saber mucho y actuar poco es como tener sed y no beber",
+    "significado": "El conocimiento necesita acción"
+  },
+  {
+    "numero": "814",
+    "tema": "Moral",
+    "refran": "Lo fácil no siempre es lo correcto",
+    "significado": "La moral elige el camino justo, no el cómodo"
+  },
+  {
+    "numero": "815",
+    "tema": "Suerte",
+    "refran": "La suerte es un reflejo de tu preparación",
+    "significado": "El azar favorece al que está listo"
+  },
+  {
+    "numero": "816",
+    "tema": "Experiencia",
+    "refran": "El tiempo no da sabiduría, la actitud sí",
+    "significado": "Aprender requiere intención"
+  },
+  {
+    "numero": "817",
+    "tema": "Economía",
+    "refran": "El que no hace cuentas, paga doble",
+    "significado": "Planear las finanzas evita gastos innecesarios"
+  },
+  {
+    "numero": "818",
+    "tema": "Clima",
+    "refran": "Tras la niebla, todo se ve más claro",
+    "significado": "Las dificultades dan perspectiva"
+  },
+  {
+    "numero": "819",
+    "tema": "Sabiduría",
+    "refran": "Habla quien sabe, escucha quien quiere saber",
+    "significado": "El saber se comparte, el sabio escucha"
+  },
+  {
+    "numero": "820",
+    "tema": "Destino",
+    "refran": "Tu camino lo escribe tu constancia",
+    "significado": "Las acciones definen el futuro"
+  },
+  {
+    "numero": "821",
+    "tema": "Ética",
+    "refran": "No cambies tu valor por un favor",
+    "significado": "La integridad vale más que la conveniencia"
+  },
+  {
+    "numero": "822",
+    "tema": "Soldador",
+    "refran": "El metal enseña más que mil discursos",
+    "significado": "El trabajo técnico revela verdades prácticas"
+  },
+  {
+    "numero": "823",
+    "tema": "Maestro",
+    "refran": "El mejor maestro también se equivoca",
+    "significado": "Enseñar incluye reconocer errores"
+  },
+  {
+    "numero": "824",
+    "tema": "Vida",
+    "refran": "Vivir es elegir con responsabilidad",
+    "significado": "Cada decisión da forma a tu camino"
+  },
+  {
+    "numero": "825",
+    "tema": "Trabajo",
+    "refran": "Sin dedicación, no hay recompensa",
+    "significado": "La entrega garantiza resultados"
+  },
+  {
+    "numero": "826",
+    "tema": "Salud",
+    "refran": "El estrés cobra factura en el cuerpo",
+    "significado": "La mente influye directamente en la salud"
+  },
+  {
+    "numero": "827",
+    "tema": "Esfuerzo",
+    "refran": "Si quieres resultados distintos, esfuérzate distinto",
+    "significado": "Cambiar implica renovar el esfuerzo"
+  },
+  {
+    "numero": "828",
+    "tema": "Perseverancia",
+    "refran": "La diferencia entre fracaso y éxito es un intento más",
+    "significado": "Seguir intentándolo es clave"
+  },
+  {
+    "numero": "829",
+    "tema": "Planificación",
+    "refran": "Planea con los pies en la tierra y la mente en el cielo",
+    "significado": "Combinar realismo y ambición"
+  },
+  {
+    "numero": "830",
+    "tema": "Amor",
+    "refran": "Quien ama no controla, acompaña",
+    "significado": "El amor se manifiesta en libertad"
+  },
+  {
+    "numero": "831",
+    "tema": "Amistad",
+    "refran": "Un amigo te dice lo que necesitas oír, no lo que quieres",
+    "significado": "La sinceridad es parte del cariño"
+  },
+  {
+    "numero": "832",
+    "tema": "Familia",
+    "refran": "La familia no es perfecta, pero es tu refugio",
+    "significado": "Se valora por lo que representa"
+  },
+  {
+    "numero": "833",
+    "tema": "Dinero",
+    "refran": "Quien no controla el gasto, pierde la libertad",
+    "significado": "La independencia financiera nace del orden"
+  },
+  {
+    "numero": "834",
+    "tema": "Tiempo",
+    "refran": "Haz que el reloj trabaje para ti",
+    "significado": "Organizarse es clave para aprovechar el día"
+  },
+  {
+    "numero": "835",
+    "tema": "Naturaleza",
+    "refran": "No hay progreso sin respeto a la raíz",
+    "significado": "La naturaleza es base del desarrollo"
+  },
+  {
+    "numero": "836",
+    "tema": "Conocimiento",
+    "refran": "Cuanto más sabes, menos presumes",
+    "significado": "La sabiduría es humilde"
+  },
+  {
+    "numero": "837",
+    "tema": "Moral",
+    "refran": "Haz lo justo incluso si pierdes",
+    "significado": "El valor está en la acción correcta"
+  },
+  {
+    "numero": "838",
+    "tema": "Suerte",
+    "refran": "Si te encuentra trabajando, la suerte se queda",
+    "significado": "El esfuerzo atrae oportunidades"
+  },
+  {
+    "numero": "839",
+    "tema": "Experiencia",
+    "refran": "No hay experiencia inútil, todo enseña",
+    "significado": "Cada momento aporta algo"
+  },
+  {
+    "numero": "840",
+    "tema": "Economía",
+    "refran": "La economía es arte de vivir con menos y lograr más",
+    "significado": "La inteligencia financiera es clave"
+  },
+  {
+    "numero": "841",
+    "tema": "Clima",
+    "refran": "Cada estación tiene su lección",
+    "significado": "Hay algo que aprender en cada cambio"
+  },
+  {
+    "numero": "842",
+    "tema": "Sabiduría",
+    "refran": "No es sabio el que mucho habla, sino el que mucho comprende",
+    "significado": "Entender es más importante que hablar"
+  },
+  {
+    "numero": "843",
+    "tema": "Destino",
+    "refran": "Tus elecciones son tus profecías",
+    "significado": "Decidir es construir el camino"
+  },
+  {
+    "numero": "844",
+    "tema": "Ética",
+    "refran": "Cuando nadie te ve, tu ética habla por ti",
+    "significado": "La verdadera integridad es interna"
+  },
+  {
+    "numero": "845",
+    "tema": "Soldador",
+    "refran": "Una chispa bien guiada une el mundo",
+    "significado": "La soldadura conecta estructuras y vidas"
+  },
+  {
+    "numero": "846",
+    "tema": "Maestro",
+    "refran": "Quien enseña con amor, educa para siempre",
+    "significado": "El afecto potencia el aprendizaje"
+  },
+  {
+    "numero": "847",
+    "tema": "Vida",
+    "refran": "No se trata de vivir más, sino de vivir mejor",
+    "significado": "La calidad de vida supera la cantidad"
+  },
+  {
+    "numero": "848",
+    "tema": "Trabajo",
+    "refran": "Haz tu trabajo como si fuera arte",
+    "significado": "La dedicación convierte lo común en especial"
+  },
+  {
+    "numero": "849",
+    "tema": "Salud",
+    "refran": "La salud es una inversión, no un gasto",
+    "significado": "Cuidarte es asegurar el futuro"
+  },
+  {
+    "numero": "850",
+    "tema": "Esfuerzo",
+    "refran": "Sin constancia, hasta el talento se pierde",
+    "significado": "El esfuerzo sostiene el potencial"
+  },
+  {
+    "numero": "851",
+    "tema": "Vida",
+    "refran": "Vive ligero, ríe más, preocúpate menos",
+    "significado": "La alegría simplifica la vida"
+  },
+  {
+    "numero": "852",
+    "tema": "Trabajo",
+    "refran": "Trabajar con alegría es trabajar con arte",
+    "significado": "El entusiasmo mejora cualquier oficio"
+  },
+  {
+    "numero": "853",
+    "tema": "Salud",
+    "refran": "La risa es el ejercicio del alma",
+    "significado": "Reír mejora el bienestar físico y emocional"
+  },
+  {
+    "numero": "854",
+    "tema": "Esfuerzo",
+    "refran": "Sube la montaña cantando, y será más corta",
+    "significado": "El ánimo positivo aligera el esfuerzo"
+  },
+  {
+    "numero": "855",
+    "tema": "Perseverancia",
+    "refran": "Quien ríe mientras camina, llega más lejos",
+    "significado": "La perseverancia con alegría es más poderosa"
+  },
+  {
+    "numero": "856",
+    "tema": "Planificación",
+    "refran": "Organiza tu día como si fuera una fiesta",
+    "significado": "La planificación con alegría es más efectiva"
+  },
+  {
+    "numero": "857",
+    "tema": "Amor",
+    "refran": "El amor alegre florece más rápido",
+    "significado": "La alegría fortalece el afecto"
+  },
+  {
+    "numero": "858",
+    "tema": "Amistad",
+    "refran": "El que ríe contigo, camina contigo",
+    "significado": "La alegría compartida refuerza la amistad"
+  },
+  {
+    "numero": "859",
+    "tema": "Familia",
+    "refran": "Una familia con risas es un hogar con raíces fuertes",
+    "significado": "La alegría une a los seres queridos"
+  },
+  {
+    "numero": "860",
+    "tema": "Dinero",
+    "refran": "Ganar dinero con alegría es doble ganancia",
+    "significado": "La actitud positiva hace más valioso el esfuerzo"
+  },
+  {
+    "numero": "861",
+    "tema": "Tiempo",
+    "refran": "Un minuto de risa vale una hora de estrés",
+    "significado": "La alegría transforma el tiempo"
+  },
+  {
+    "numero": "862",
+    "tema": "Naturaleza",
+    "refran": "Baila con la lluvia, no la maldigas",
+    "significado": "Disfruta lo que no puedes cambiar"
+  },
+  {
+    "numero": "863",
+    "tema": "Conocimiento",
+    "refran": "Aprender riendo se aprende mejor",
+    "significado": "El humor mejora el aprendizaje"
+  },
+  {
+    "numero": "864",
+    "tema": "Moral",
+    "refran": "Haz el bien y sonríe al hacerlo",
+    "significado": "La moral puede ser alegre"
+  },
+  {
+    "numero": "865",
+    "tema": "Suerte",
+    "refran": "La suerte prefiere a los que la reciben con una sonrisa",
+    "significado": "El optimismo atrae oportunidades"
+  },
+  {
+    "numero": "866",
+    "tema": "Experiencia",
+    "refran": "Reír de tus errores los convierte en sabiduría",
+    "significado": "La alegría transforma los fracasos"
+  },
+  {
+    "numero": "867",
+    "tema": "Economía",
+    "refran": "La mejor inversión: una carcajada diaria",
+    "significado": "La alegría también es un activo"
+  },
+  {
+    "numero": "868",
+    "tema": "Clima",
+    "refran": "Después del trueno, ríe con el sol",
+    "significado": "Todo pasa, incluso las tormentas"
+  },
+  {
+    "numero": "869",
+    "tema": "Sabiduría",
+    "refran": "El sabio sonríe antes de hablar",
+    "significado": "La serenidad es señal de sabiduría"
+  },
+  {
+    "numero": "870",
+    "tema": "Destino",
+    "refran": "Camina hacia tu destino con alegría y lo harás más ligero",
+    "significado": "La actitud facilita el camino"
+  },
+  {
+    "numero": "871",
+    "tema": "Ética",
+    "refran": "Hacer lo correcto con alegría, es doble virtud",
+    "significado": "La ética alegre inspira"
+  },
+  {
+    "numero": "872",
+    "tema": "Soldador",
+    "refran": "Un taller con risas suelda mejor",
+    "significado": "La alegría mejora el ambiente laboral"
+  },
+  {
+    "numero": "873",
+    "tema": "Maestro",
+    "refran": "El maestro que ríe enseña dos veces",
+    "significado": "La alegría motiva al alumno"
+  },
+  {
+    "numero": "874",
+    "tema": "Vida",
+    "refran": "Vivir bailando también es una forma de pensar",
+    "significado": "La alegría es una filosofía de vida"
+  },
+  {
+    "numero": "875",
+    "tema": "Trabajo",
+    "refran": "Un trabajo alegre vale por dos",
+    "significado": "La actitud duplica el valor del esfuerzo"
+  },
+  {
+    "numero": "876",
+    "tema": "Salud",
+    "refran": "La mejor vitamina: la risa",
+    "significado": "La alegría fortalece el cuerpo"
+  },
+  {
+    "numero": "877",
+    "tema": "Esfuerzo",
+    "refran": "Empuja cantando y llegarás más lejos",
+    "significado": "La alegría sostiene el esfuerzo"
+  },
+  {
+    "numero": "878",
+    "tema": "Perseverancia",
+    "refran": "El que sonríe mientras insiste, nunca se rinde",
+    "significado": "El buen ánimo da fuerza"
+  },
+  {
+    "numero": "879",
+    "tema": "Planificación",
+    "refran": "Planear con alegría es comenzar bien",
+    "significado": "El entusiasmo mejora cualquier meta"
+  },
+  {
+    "numero": "880",
+    "tema": "Amor",
+    "refran": "El amor sin risa es como flor sin sol",
+    "significado": "La alegría alimenta el cariño"
+  },
+  {
+    "numero": "881",
+    "tema": "Amistad",
+    "refran": "Las risas son el pegamento de la amistad",
+    "significado": "La alegría une más que las palabras"
+  },
+  {
+    "numero": "882",
+    "tema": "Familia",
+    "refran": "Una carcajada en familia vale oro",
+    "significado": "La alegría familiar crea memorias"
+  },
+  {
+    "numero": "883",
+    "tema": "Dinero",
+    "refran": "El que ríe con poco, es rico sin saberlo",
+    "significado": "La alegría es verdadera riqueza"
+  },
+  {
+    "numero": "884",
+    "tema": "Tiempo",
+    "refran": "El tiempo pasa, ríe mientras puedas",
+    "significado": "Disfrutar del momento es sabio"
+  },
+  {
+    "numero": "885",
+    "tema": "Naturaleza",
+    "refran": "La flor sonríe sin que nadie la vea",
+    "significado": "La alegría puede ser silenciosa"
+  },
+  {
+    "numero": "886",
+    "tema": "Conocimiento",
+    "refran": "Aprender algo nuevo alegra el corazón",
+    "significado": "El saber también da felicidad"
+  },
+  {
+    "numero": "887",
+    "tema": "Moral",
+    "refran": "Ser bueno y feliz es posible",
+    "significado": "La ética y la alegría no están reñidas"
+  },
+  {
+    "numero": "888",
+    "tema": "Suerte",
+    "refran": "Ríe y la suerte te reconocerá",
+    "significado": "El buen humor atrae lo bueno"
+  },
+  {
+    "numero": "889",
+    "tema": "Experiencia",
+    "refran": "Las mejores historias tienen risas y lecciones",
+    "significado": "La alegría hace memorable la experiencia"
+  },
+  {
+    "numero": "890",
+    "tema": "Economía",
+    "refran": "Una sonrisa vale más que mil monedas",
+    "significado": "La alegría es un recurso universal"
+  },
+  {
+    "numero": "891",
+    "tema": "Clima",
+    "refran": "Si llueve, sal con botas y una sonrisa",
+    "significado": "Adáptate con alegría a lo inevitable"
+  },
+  {
+    "numero": "892",
+    "tema": "Sabiduría",
+    "refran": "El sabio no solo piensa, también sonríe",
+    "significado": "La alegría complementa el conocimiento"
+  },
+  {
+    "numero": "893",
+    "tema": "Destino",
+    "refran": "Tu destino mejora con una sonrisa en el camino",
+    "significado": "El ánimo influye en el futuro"
+  },
+  {
+    "numero": "894",
+    "tema": "Ética",
+    "refran": "Sé justo y feliz: se puede",
+    "significado": "Hacer el bien con alegría es doble ejemplo"
+  },
+  {
+    "numero": "895",
+    "tema": "Soldador",
+    "refran": "Cada chispa alegre crea una estructura firme",
+    "significado": "El entusiasmo se refleja en la calidad"
+  },
+  {
+    "numero": "896",
+    "tema": "Maestro",
+    "refran": "El maestro feliz deja huellas eternas",
+    "significado": "La alegría contagia aprendizaje"
+  },
+  {
+    "numero": "897",
+    "tema": "Vida",
+    "refran": "Vive como si cada día fuera fiesta",
+    "significado": "La alegría convierte lo ordinario en especial"
+  },
+  {
+    "numero": "898",
+    "tema": "Trabajo",
+    "refran": "Si lo haces con amor, trabajarás feliz",
+    "significado": "La pasión convierte el deber en alegría"
+  },
+  {
+    "numero": "899",
+    "tema": "Salud",
+    "refran": "La risa es contagiosa, y también curativa",
+    "significado": "Compartir alegría beneficia a todos"
+  },
+  {
+    "numero": "900",
+    "tema": "Esfuerzo",
+    "refran": "Con buena actitud, cualquier carga pesa menos",
+    "significado": "El ánimo influye en la resistencia"
+  },
+  {
+    "numero": "901",
+    "tema": "Vida",
+    "refran": "La vida te sonríe si tú le sonríes primero",
+    "significado": "La actitud positiva mejora tu experiencia"
+  },
+  {
+    "numero": "902",
+    "tema": "Trabajo",
+    "refran": "Trabaja con alegría y nunca te faltará motivación",
+    "significado": "El entusiasmo mantiene la productividad"
+  },
+  {
+    "numero": "903",
+    "tema": "Salud",
+    "refran": "Una mente feliz es medicina sin receta",
+    "significado": "La alegría promueve la salud mental"
+  },
+  {
+    "numero": "904",
+    "tema": "Esfuerzo",
+    "refran": "El esfuerzo con risa se vuelve más ligero",
+    "significado": "El ánimo hace más llevadero el trabajo duro"
+  },
+  {
+    "numero": "905",
+    "tema": "Perseverancia",
+    "refran": "La constancia alegre abre más puertas que la fuerza",
+    "significado": "La alegría facilita la perseverancia"
+  },
+  {
+    "numero": "906",
+    "tema": "Planificación",
+    "refran": "Planifica con sonrisa y ejecuta con fe",
+    "significado": "Una actitud positiva impulsa la acción"
+  },
+  {
+    "numero": "907",
+    "tema": "Amor",
+    "refran": "Donde hay risa, el amor crece",
+    "significado": "El buen humor fortalece los lazos amorosos"
+  },
+  {
+    "numero": "908",
+    "tema": "Amistad",
+    "refran": "Una carcajada une más que mil palabras",
+    "significado": "La alegría compartida crea amistades duraderas"
+  },
+  {
+    "numero": "909",
+    "tema": "Familia",
+    "refran": "Familia que ríe unida, permanece unida",
+    "significado": "La alegría refuerza los vínculos familiares"
+  },
+  {
+    "numero": "910",
+    "tema": "Dinero",
+    "refran": "Riqueza es reír sin preocuparse",
+    "significado": "La tranquilidad emocional también es riqueza"
+  },
+  {
+    "numero": "911",
+    "tema": "Tiempo",
+    "refran": "El tiempo feliz no se siente pasar",
+    "significado": "La alegría hace que el tiempo vuele"
+  },
+  {
+    "numero": "912",
+    "tema": "Naturaleza",
+    "refran": "El sol sale también para quienes saben sonreír",
+    "significado": "La alegría conecta con el entorno"
+  },
+  {
+    "numero": "913",
+    "tema": "Conocimiento",
+    "refran": "Aprender con alegría es aprender para siempre",
+    "significado": "El entusiasmo mejora la retención"
+  },
+  {
+    "numero": "914",
+    "tema": "Moral",
+    "refran": "Haz el bien con una sonrisa, y el mundo se contagia",
+    "significado": "La alegría impulsa actos éticos"
+  },
+  {
+    "numero": "915",
+    "tema": "Suerte",
+    "refran": "La suerte prefiere a los que no dejan de reír",
+    "significado": "El buen humor atrae buenas oportunidades"
+  },
+  {
+    "numero": "916",
+    "tema": "Experiencia",
+    "refran": "Las lecciones alegres se recuerdan con cariño",
+    "significado": "El aprendizaje feliz es duradero"
+  },
+  {
+    "numero": "917",
+    "tema": "Economía",
+    "refran": "Una economía alegre es la de quien vive con poco y ríe mucho",
+    "significado": "La felicidad no depende de lo material"
+  },
+  {
+    "numero": "918",
+    "tema": "Clima",
+    "refran": "Si hay tormenta, saca el paraguas y la risa",
+    "significado": "Adaptarse con buen ánimo es sabiduría"
+  },
+  {
+    "numero": "919",
+    "tema": "Sabiduría",
+    "refran": "El sabio sabe que una sonrisa enseña más que un sermón",
+    "significado": "La alegría también comunica conocimiento"
+  },
+  {
+    "numero": "920",
+    "tema": "Destino",
+    "refran": "Tu destino se endereza con cada risa sincera",
+    "significado": "El ánimo positivo mejora el camino"
+  },
+  {
+    "numero": "921",
+    "tema": "Ética",
+    "refran": "Ser justo con alegría es doble ejemplo",
+    "significado": "La moral alegre es contagiosa"
+  },
+  {
+    "numero": "922",
+    "tema": "Soldador",
+    "refran": "Un taller con alegría suelda futuro",
+    "significado": "El entusiasmo mejora el oficio"
+  },
+  {
+    "numero": "923",
+    "tema": "Maestro",
+    "refran": "El maestro alegre deja huella profunda",
+    "significado": "La alegría potencia la enseñanza"
+  },
+  {
+    "numero": "924",
+    "tema": "Vida",
+    "refran": "Ríe mientras vivas, y vivirás más",
+    "significado": "La alegría alarga y embellece la vida"
+  },
+  {
+    "numero": "925",
+    "tema": "Trabajo",
+    "refran": "Quien trabaja sonriendo, también inspira",
+    "significado": "La actitud positiva se contagia"
+  },
+  {
+    "numero": "926",
+    "tema": "Salud",
+    "refran": "Cuerpo que ríe, cuerpo que vive",
+    "significado": "La alegría es un antídoto contra el malestar"
+  },
+  {
+    "numero": "927",
+    "tema": "Esfuerzo",
+    "refran": "El esfuerzo feliz vale el doble",
+    "significado": "La disposición alegre mejora el rendimiento"
+  },
+  {
+    "numero": "928",
+    "tema": "Perseverancia",
+    "refran": "Insiste con risa, y llegarás más lejos",
+    "significado": "La alegría es compañera del éxito"
+  },
+  {
+    "numero": "929",
+    "tema": "Planificación",
+    "refran": "Un plan alegre es medio camino ganado",
+    "significado": "La actitud facilita el inicio"
+  },
+  {
+    "numero": "930",
+    "tema": "Amor",
+    "refran": "El amor sin risa es una flor sin color",
+    "significado": "La alegría alimenta el cariño"
+  },
+  {
+    "numero": "931",
+    "tema": "Amistad",
+    "refran": "Los amigos que ríen juntos, se entienden sin palabras",
+    "significado": "La risa crea conexiones duraderas"
+  },
+  {
+    "numero": "932",
+    "tema": "Familia",
+    "refran": "Ríe en casa, y el mundo será más amable",
+    "significado": "La alegría familiar influye en todo"
+  },
+  {
+    "numero": "933",
+    "tema": "Dinero",
+    "refran": "El que ríe con poco, sabe ahorrar sonrisas",
+    "significado": "La alegría es también una forma de riqueza"
+  },
+  {
+    "numero": "934",
+    "tema": "Tiempo",
+    "refran": "Ríe ahora, que mañana será otro día",
+    "significado": "El presente alegre es lo más valioso"
+  },
+  {
+    "numero": "935",
+    "tema": "Naturaleza",
+    "refran": "La naturaleza sonríe cuando tú también lo haces",
+    "significado": "Hay conexión entre el ánimo y el entorno"
+  },
+  {
+    "numero": "936",
+    "tema": "Conocimiento",
+    "refran": "El saber alegre se comparte mejor",
+    "significado": "La enseñanza con alegría es efectiva"
+  },
+  {
+    "numero": "937",
+    "tema": "Moral",
+    "refran": "Sé bueno con alegría y contagiarás el bien",
+    "significado": "La moral positiva transforma entornos"
+  },
+  {
+    "numero": "938",
+    "tema": "Suerte",
+    "refran": "La suerte es amiga de la gente feliz",
+    "significado": "La alegría trae oportunidades"
+  },
+  {
+    "numero": "939",
+    "tema": "Experiencia",
+    "refran": "La experiencia alegre se convierte en memoria bonita",
+    "significado": "Recordar con alegría fortalece"
+  },
+  {
+    "numero": "940",
+    "tema": "Economía",
+    "refran": "Quien ríe más, gasta menos en preocupaciones",
+    "significado": "La alegría reduce estrés financiero"
+  },
+  {
+    "numero": "941",
+    "tema": "Clima",
+    "refran": "Cada sol tiene su nube, y cada nube su arcoíris",
+    "significado": "Todo clima tiene su lado alegre"
+  },
+  {
+    "numero": "942",
+    "tema": "Sabiduría",
+    "refran": "La alegría también es una forma de inteligencia",
+    "significado": "Ser feliz requiere sabiduría"
+  },
+  {
+    "numero": "943",
+    "tema": "Destino",
+    "refran": "Construye tu destino con alegría y ladrillos firmes",
+    "significado": "La actitud da forma al futuro"
+  },
+  {
+    "numero": "944",
+    "tema": "Ética",
+    "refran": "Hacer el bien con alegría es sembrar ejemplo",
+    "significado": "La alegría potencia los valores"
+  },
+  {
+    "numero": "945",
+    "tema": "Soldador",
+    "refran": "Un cordón hecho con alegría une más fuerte",
+    "significado": "La actitud se refleja en la precisión"
+  },
+  {
+    "numero": "946",
+    "tema": "Maestro",
+    "refran": "El maestro que ríe, enseña hasta sin hablar",
+    "significado": "El ejemplo alegre motiva más"
+  },
+  {
+    "numero": "947",
+    "tema": "Vida",
+    "refran": "Vivir con alegría es honrar cada día",
+    "significado": "La gratitud se expresa con buen ánimo"
+  },
+  {
+    "numero": "948",
+    "tema": "Trabajo",
+    "refran": "Haz de tu trabajo una danza diaria",
+    "significado": "La alegría da ritmo al esfuerzo"
+  },
+  {
+    "numero": "949",
+    "tema": "Salud",
+    "refran": "Una risa a tiempo es mejor que una pastilla",
+    "significado": "La alegría previene el malestar"
+  },
+  {
+    "numero": "950",
+    "tema": "Esfuerzo",
+    "refran": "Si vas a sudar, que sea con alegría",
+    "significado": "El trabajo se lleva mejor con actitud positiva"
+  },
+  {
+    "numero": "951",
+    "tema": "Vida",
+    "refran": "Una vida con risa es una vida bien vivida",
+    "significado": "La alegría da sentido a la existencia"
+  },
+  {
+    "numero": "952",
+    "tema": "Trabajo",
+    "refran": "El que ríe trabajando, ya ganó la mitad",
+    "significado": "La actitud hace más fácil la jornada"
+  },
+  {
+    "numero": "953",
+    "tema": "Salud",
+    "refran": "La risa no cura todo, pero sí ayuda a todo",
+    "significado": "Reír mejora la salud física y mental"
+  },
+  {
+    "numero": "954",
+    "tema": "Familia",
+    "refran": "Una risa en familia vale por mil regalos",
+    "significado": "La alegría fortalece los lazos familiares"
+  },
+  {
+    "numero": "955",
+    "tema": "Esfuerzo",
+    "refran": "Si vas a dar el 100%, que sea con una sonrisa",
+    "significado": "El esfuerzo alegre es más sostenible"
+  },
+  {
+    "numero": "956",
+    "tema": "Tiempo",
+    "refran": "Ríe ahora, no lo postergues",
+    "significado": "La alegría debe vivirse en el presente"
+  },
+  {
+    "numero": "957",
+    "tema": "Amor",
+    "refran": "Amar con alegría es amar sin miedo",
+    "significado": "La risa en pareja fortalece el vínculo"
+  },
+  {
+    "numero": "958",
+    "tema": "Amistad",
+    "refran": "Los amigos que ríen juntos, viven más",
+    "significado": "La alegría compartida alarga la amistad"
+  },
+  {
+    "numero": "959",
+    "tema": "Salud",
+    "refran": "Una carcajada al día aleja al doctor",
+    "significado": "Reír previene el estrés y enfermedades"
+  },
+  {
+    "numero": "960",
+    "tema": "Naturaleza",
+    "refran": "Incluso el hielo sonríe con el sol",
+    "significado": "Hasta en la adversidad hay belleza"
+  },
+  {
+    "numero": "961",
+    "tema": "Sabiduría",
+    "refran": "El sabio se ríe de sus errores",
+    "significado": "Aceptar con humor es señal de inteligencia"
+  },
+  {
+    "numero": "962",
+    "tema": "Destino",
+    "refran": "Ríe mientras avanzas, el camino lo agradecerá",
+    "significado": "La alegría facilita el viaje de la vida"
+  },
+  {
+    "numero": "963",
+    "tema": "Ética",
+    "refran": "Haz el bien y sonríe, la justicia también puede ser feliz",
+    "significado": "La alegría puede acompañar los valores"
+  },
+  {
+    "numero": "964",
+    "tema": "Maestro",
+    "refran": "El maestro feliz deja lecciones eternas",
+    "significado": "La alegría en la enseñanza marca generaciones"
+  },
+  {
+    "numero": "965",
+    "tema": "Conocimiento",
+    "refran": "La risa también enseña",
+    "significado": "El humor es herramienta para aprender"
+  },
+  {
+    "numero": "966",
+    "tema": "Clima",
+    "refran": "Aunque nieve, no congeles tu sonrisa",
+    "significado": "El estado de ánimo no depende del clima"
+  },
+  {
+    "numero": "967",
+    "tema": "Economía",
+    "refran": "Reír cuesta menos que preocuparse",
+    "significado": "La alegría alivia más que el dinero"
+  },
+  {
+    "numero": "968",
+    "tema": "Experiencia",
+    "refran": "Las mejores historias se cuentan riendo",
+    "significado": "La risa transforma las vivencias"
+  },
+  {
+    "numero": "969",
+    "tema": "Soldador",
+    "refran": "Soldar con alegría deja uniones más firmes",
+    "significado": "La actitud influye hasta en los detalles técnicos"
+  },
+  {
+    "numero": "970",
+    "tema": "Destino",
+    "refran": "El que sonríe al caminar, construye mejor su camino",
+    "significado": "La actitud define el viaje"
+  },
+  {
+    "numero": "971",
+    "tema": "Sabiduría",
+    "refran": "Quien ríe al aprender, nunca olvida",
+    "significado": "La alegría ayuda a recordar"
+  },
+  {
+    "numero": "972",
+    "tema": "Trabajo",
+    "refran": "Un taller con risas suelda con alma",
+    "significado": "La alegría mejora el ambiente laboral"
+  },
+  {
+    "numero": "973",
+    "tema": "Familia",
+    "refran": "Reír en casa es sembrar recuerdos",
+    "significado": "La alegría familiar deja huellas duraderas"
+  },
+  {
+    "numero": "974",
+    "tema": "Salud",
+    "refran": "El cuerpo agradece cada sonrisa",
+    "significado": "Reír mejora el bienestar general"
+  },
+  {
+    "numero": "975",
+    "tema": "Vida",
+    "refran": "La vida sin risa es solo rutina",
+    "significado": "La alegría da color a la existencia"
+  },
+  {
+    "numero": "976",
+    "tema": "Tiempo",
+    "refran": "Cada minuto de risa es tiempo bien usado",
+    "significado": "La alegría enriquece el presente"
+  },
+  {
+    "numero": "977",
+    "tema": "Amor",
+    "refran": "El amor con risa es más fuerte que el tiempo",
+    "significado": "La alegría conserva el cariño"
+  },
+  {
+    "numero": "978",
+    "tema": "Amistad",
+    "refran": "Las carcajadas construyen puentes",
+    "significado": "La risa crea lazos inquebrantables"
+  },
+  {
+    "numero": "979",
+    "tema": "Esfuerzo",
+    "refran": "Si trabajas feliz, no te pesa",
+    "significado": "El esfuerzo alegre se disfruta"
+  },
+  {
+    "numero": "980",
+    "tema": "Planificación",
+    "refran": "Planear con alegría asegura un buen inicio",
+    "significado": "La actitud positiva ayuda desde el principio"
+  },
+  {
+    "numero": "981",
+    "tema": "Clima",
+    "refran": "Incluso el viento más frío se puede enfrentar con humor",
+    "significado": "El ánimo ayuda en cualquier situación"
+  },
+  {
+    "numero": "982",
+    "tema": "Destino",
+    "refran": "Tu destino mejora cuando sonríes sin motivo",
+    "significado": "La alegría influye en el futuro"
+  },
+  {
+    "numero": "983",
+    "tema": "Soldador",
+    "refran": "La chispa alegre no quema, ilumina",
+    "significado": "La actitud mejora hasta el trabajo más rudo"
+  },
+  {
+    "numero": "984",
+    "tema": "Maestro",
+    "refran": "Quien enseña con alegría, cultiva sabiduría",
+    "significado": "El buen humor es buen maestro"
+  },
+  {
+    "numero": "985",
+    "tema": "Conocimiento",
+    "refran": "El saber con humor se comparte mejor",
+    "significado": "La alegría hace más fácil enseñar"
+  },
+  {
+    "numero": "986",
+    "tema": "Salud",
+    "refran": "Una buena risa es mejor que mil preocupaciones",
+    "significado": "Reír alivia el cuerpo y la mente"
+  },
+  {
+    "numero": "987",
+    "tema": "Trabajo",
+    "refran": "Con alegría, hasta el lunes se disfruta",
+    "significado": "La actitud transforma el entorno laboral"
+  },
+  {
+    "numero": "988",
+    "tema": "Naturaleza",
+    "refran": "Ríe con las aves y sanarás con el viento",
+    "significado": "La alegría conecta con la naturaleza"
+  },
+  {
+    "numero": "989",
+    "tema": "Familia",
+    "refran": "Donde hay risa, hay hogar",
+    "significado": "La alegría es parte del calor familiar"
+  },
+  {
+    "numero": "990",
+    "tema": "Economía",
+    "refran": "Ríe sin factura, sonríe sin deuda",
+    "significado": "La alegría es un bien gratuito"
+  },
+  {
+    "numero": "991",
+    "tema": "Sabiduría",
+    "refran": "El que sonríe al corregir, enseña mejor",
+    "significado": "La corrección amable es más efectiva"
+  },
+  {
+    "numero": "992",
+    "tema": "Ética",
+    "refran": "Una sonrisa no reemplaza lo correcto, pero lo acompaña bien",
+    "significado": "La ética también puede ser alegre"
+  },
+  {
+    "numero": "993",
+    "tema": "Tiempo",
+    "refran": "Ríe mientras puedas, el reloj no se detiene",
+    "significado": "Aprovecha cada instante con alegría"
+  },
+  {
+    "numero": "994",
+    "tema": "Esfuerzo",
+    "refran": "El sudor con sonrisa pesa menos",
+    "significado": "La alegría suaviza el cansancio"
+  },
+  {
+    "numero": "995",
+    "tema": "Amistad",
+    "refran": "Una risa a tiempo salva amistades",
+    "significado": "El humor resuelve tensiones"
+  },
+  {
+    "numero": "996",
+    "tema": "Destino",
+    "refran": "Sonríe al error y el destino se ajusta",
+    "significado": "El buen ánimo cambia el rumbo"
+  },
+  {
+    "numero": "997",
+    "tema": "Maestro",
+    "refran": "Quien ríe enseñando, enseña a vivir",
+    "significado": "La alegría forma más que la técnica"
+  },
+  {
+    "numero": "998",
+    "tema": "Vida",
+    "refran": "La vida ríe contigo, no de ti",
+    "significado": "Si te tomas con humor, todo mejora"
+  },
+  {
+    "numero": "999",
+    "tema": "Salud",
+    "refran": "Una sonrisa honesta es mejor que un medicamento costoso",
+    "significado": "La alegría es medicina preventiva"
+  },
+  {
+    "numero": "1000",
+    "tema": "Trabajo",
+    "refran": "Trabaja feliz y la fatiga se vuelve orgullo",
+    "significado": "La actitud convierte el cansancio en satisfacción"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "802985934954",
+    "project_id": "rio-a72e9",
+    "storage_bucket": "rio-a72e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:802985934954:android:9f32e79f17c37c892b8a13",
+        "android_client_info": {
+          "package_name": "com.riodecoration.riobaldosas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGqgcLzrtXdOXxhUnQcX08q009vVAs85E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

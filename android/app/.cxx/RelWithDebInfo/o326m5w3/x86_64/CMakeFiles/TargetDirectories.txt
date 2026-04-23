@@ -1,0 +1,2 @@
+C:/Users/User/Documents/rio/rio_baldosas/android/app/.cxx/RelWithDebInfo/o326m5w3/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/User/Documents/rio/rio_baldosas/android/app/.cxx/RelWithDebInfo/o326m5w3/x86_64/CMakeFiles/rebuild_cache.dir
